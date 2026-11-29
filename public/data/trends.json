@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:39:37.200Z",
+  "generatedAt": "2026-11-29T02:44:55.062Z",
   "snapshots": [
     {
       "key": "7d",
@@ -187,33 +187,33 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 173,
-      "overview_en": "Across 173 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 173 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
         "Politics",
-        "Social media",
-        "Journalism"
+        "Journalism",
+        "Social media"
       ],
       "hot_topics_zh": [
         "And",
         "The",
         "Politics",
-        "Social media",
-        "Journalism"
+        "Journalism",
+        "Social media"
       ],
       "high_frequency_keywords": [
         {
           "label_en": "And",
           "label_zh": "And",
-          "count": 44
+          "count": 40
         },
         {
           "label_en": "The",
           "label_zh": "The",
-          "count": 42
+          "count": 38
         },
         {
           "label_en": "Politics",
@@ -221,13 +221,13 @@
           "count": 25
         },
         {
-          "label_en": "Social media",
-          "label_zh": "Social media",
-          "count": 22
-        },
-        {
           "label_en": "Journalism",
           "label_zh": "Journalism",
+          "count": 21
+        },
+        {
+          "label_en": "Social media",
+          "label_zh": "Social media",
           "count": 21
         },
         {
@@ -260,32 +260,32 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 75
+          "count": 71
         },
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 23
+          "count": 22
         },
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 22
+          "count": 20
         },
         {
           "label_en": "survey",
           "label_zh": "survey",
-          "count": 21
+          "count": 19
         },
         {
           "label_en": "experiment",
           "label_zh": "experiment",
-          "count": 19
+          "count": 18
         },
         {
           "label_en": "content analysis",
           "label_zh": "content analysis",
-          "count": 11
+          "count": 10
         },
         {
           "label_en": "review",
@@ -293,14 +293,14 @@
           "count": 7
         },
         {
-          "label_en": "case study",
-          "label_zh": "case study",
-          "count": 5
-        },
-        {
           "label_en": "discourse analysis",
           "label_zh": "discourse analysis",
           "count": 5
+        },
+        {
+          "label_en": "case study",
+          "label_zh": "case study",
+          "count": 4
         },
         {
           "label_en": "network analysis",
@@ -314,7 +314,7 @@
     {
       "journalName": "JOURNAL OF COMMUNICATION",
       "journalSlug": "journal-of-communication",
-      "paperCount": 6,
+      "paperCount": 5,
       "topic_bias_en": [
         "And",
         "The",
@@ -329,15 +329,11 @@
       ],
       "method_bias_en": [
         "mixed methods",
-        "computational analysis",
-        "theoretical analysis",
-        "conceptual elaboration"
+        "computational analysis"
       ],
       "method_bias_zh": [
         "mixed methods",
-        "computational analysis",
-        "理论分析",
-        "概念阐释"
+        "computational analysis"
       ]
     },
     {
@@ -455,7 +451,7 @@
     {
       "journalName": "Policy & Internet",
       "journalSlug": "policy-and-internet",
-      "paperCount": 20,
+      "paperCount": 9,
       "topic_bias_en": [
         "The",
         "And",
@@ -470,15 +466,15 @@
       ],
       "method_bias_en": [
         "mixed methods",
-        "survey",
-        "interview",
-        "experiment"
+        "experiment",
+        "computational analysis",
+        "discourse analysis"
       ],
       "method_bias_zh": [
         "mixed methods",
-        "survey",
-        "interview",
-        "experiment"
+        "experiment",
+        "computational analysis",
+        "discourse analysis"
       ]
     },
     {
@@ -544,12 +540,12 @@
     {
       "label_en": "And",
       "label_zh": "And",
-      "count": 44
+      "count": 40
     },
     {
       "label_en": "The",
       "label_zh": "The",
-      "count": 42
+      "count": 38
     },
     {
       "label_en": "Politics",
@@ -557,13 +553,13 @@
       "count": 25
     },
     {
-      "label_en": "Social media",
-      "label_zh": "Social media",
-      "count": 22
-    },
-    {
       "label_en": "Journalism",
       "label_zh": "Journalism",
+      "count": 21
+    },
+    {
+      "label_en": "Social media",
+      "label_zh": "Social media",
       "count": 21
     },
     {
@@ -606,32 +602,32 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 75
+      "count": 71
     },
     {
       "label_en": "computational analysis",
       "label_zh": "computational analysis",
-      "count": 23
+      "count": 22
     },
     {
       "label_en": "interview",
       "label_zh": "interview",
-      "count": 22
+      "count": 20
     },
     {
       "label_en": "survey",
       "label_zh": "survey",
-      "count": 21
+      "count": 19
     },
     {
       "label_en": "experiment",
       "label_zh": "experiment",
-      "count": 19
+      "count": 18
     },
     {
       "label_en": "content analysis",
       "label_zh": "content analysis",
-      "count": 11
+      "count": 10
     },
     {
       "label_en": "review",
@@ -639,14 +635,14 @@
       "count": 7
     },
     {
-      "label_en": "case study",
-      "label_zh": "case study",
-      "count": 5
-    },
-    {
       "label_en": "discourse analysis",
       "label_zh": "discourse analysis",
       "count": 5
+    },
+    {
+      "label_en": "case study",
+      "label_zh": "case study",
+      "count": 4
     },
     {
       "label_en": "network analysis",
@@ -654,13 +650,13 @@
       "count": 2
     },
     {
-      "label_en": "theoretical analysis",
-      "label_zh": "理论分析",
-      "count": 2
-    },
-    {
       "label_en": "cross-country comparison",
       "label_zh": "跨国比较",
+      "count": 1
+    },
+    {
+      "label_en": "online experiment",
+      "label_zh": "在线实验",
       "count": 1
     }
   ]
