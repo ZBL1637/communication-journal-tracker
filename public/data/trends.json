@@ -1,91 +1,17 @@
 {
-  "generatedAt": "2026-11-30T03:03:06.071Z",
+  "generatedAt": "2026-12-01T10:18:27.292Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 5,
-      "overview_en": "Across 5 papers, the most visible themes are Coming, Together, Interspecies. Researchers most often rely on mixed methods, review to explain what these changes mean for communication.",
-      "overview_zh": "Across 5 papers, the most visible themes are Coming, Together, Interspecies. Researchers most often rely on mixed methods, review to explain what these changes mean for communication.",
-      "hot_topics_en": [
-        "Coming",
-        "Together",
-        "Interspecies",
-        "Interaction",
-        "The"
-      ],
-      "hot_topics_zh": [
-        "Coming",
-        "Together",
-        "Interspecies",
-        "Interaction",
-        "The"
-      ],
-      "high_frequency_keywords": [
-        {
-          "label_en": "Coming",
-          "label_zh": "Coming",
-          "count": 1
-        },
-        {
-          "label_en": "Together",
-          "label_zh": "Together",
-          "count": 1
-        },
-        {
-          "label_en": "Interspecies",
-          "label_zh": "Interspecies",
-          "count": 1
-        },
-        {
-          "label_en": "Interaction",
-          "label_zh": "Interaction",
-          "count": 1
-        },
-        {
-          "label_en": "The",
-          "label_zh": "The",
-          "count": 1
-        },
-        {
-          "label_en": "Practice",
-          "label_zh": "Practice",
-          "count": 1
-        },
-        {
-          "label_en": "Mental",
-          "label_zh": "Mental",
-          "count": 1
-        },
-        {
-          "label_en": "Health",
-          "label_zh": "Health",
-          "count": 1
-        },
-        {
-          "label_en": "Care",
-          "label_zh": "Care",
-          "count": 1
-        },
-        {
-          "label_en": "Narrative",
-          "label_zh": "Narrative",
-          "count": 1
-        }
-      ],
-      "high_frequency_methods": [
-        {
-          "label_en": "mixed methods",
-          "label_zh": "mixed methods",
-          "count": 4
-        },
-        {
-          "label_en": "review",
-          "label_zh": "review",
-          "count": 1
-        }
-      ]
+      "paperCount": 0,
+      "overview_en": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "hot_topics_en": [],
+      "hot_topics_zh": [],
+      "high_frequency_keywords": [],
+      "high_frequency_methods": []
     },
     {
       "key": "30d",
@@ -187,9 +113,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 161,
-      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 160,
+      "overview_en": "Across 160 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 160 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -268,13 +194,13 @@
           "count": 22
         },
         {
-          "label_en": "interview",
-          "label_zh": "interview",
-          "count": 20
-        },
-        {
           "label_en": "survey",
           "label_zh": "survey",
+          "count": 19
+        },
+        {
+          "label_en": "interview",
+          "label_zh": "interview",
           "count": 19
         },
         {
@@ -480,7 +406,7 @@
     {
       "journalName": "International Journal of Press/Politics",
       "journalSlug": "international-journal-of-press-politics",
-      "paperCount": 10,
+      "paperCount": 9,
       "topic_bias_en": [
         "And",
         "The",
@@ -610,13 +536,13 @@
       "count": 22
     },
     {
-      "label_en": "interview",
-      "label_zh": "interview",
-      "count": 20
-    },
-    {
       "label_en": "survey",
       "label_zh": "survey",
+      "count": 19
+    },
+    {
+      "label_en": "interview",
+      "label_zh": "interview",
       "count": 19
     },
     {
