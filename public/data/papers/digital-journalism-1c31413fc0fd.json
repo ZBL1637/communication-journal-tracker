@@ -1,0 +1,81 @@
+{
+  "id": "digital-journalism-1c31413fc0fd",
+  "doi": "10.1080/21670811.2026.2767815",
+  "url": "https://doi.org/10.1080/21670811.2026.2767815",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-11-27T08:01:08.000Z",
+  "authors": [
+    "Téwodros W. Workneh",
+    "Harrison J. LeJeune",
+    "Téwodros W.",
+    "Workneh Harrison",
+    "J. LeJeune",
+    "Kent State",
+    "Kent",
+    "OH",
+    "USA"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-02T17:08:55.082Z",
+  "language": "en",
+  "raw_title": "The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities",
+  "raw_abstract": "This study examines the material and political conditions of Ethiopia’s nascent fact-checking ecosystem during a critical period of political transition and armed conflict. Drawing from the critical political economy of communication (CPEC), networked gatekeeping theory (NGT), and scholarship on epistemic governance, we investigate how verification practitioners navigate a doubly challenged environment defined by authoritarian legacies and ethnic polarization. Through a qualitative multiple-case study of three prominent organizations and in-depth interviews with practitioners, we identify three critical dynamics. First, findings reveal how the donor-driven “NGO model” dictates operational realities, creating a “project economy” and a severe linguistic divide that prioritizes legibility to Western funders over local accessibility. Second, the study documents “state mimicry,” demonstrating how the government co-opts the aesthetics of verification to construct a closed epistemic loop and act as a rival gatekeeper. Third, we foreground a “sociotechnical void” wherein, lacking automated bias-mitigation infrastructures, practitioners face the exhausting manual labor of trust calibration while battling the algorithmic visibility trap of global platforms. Our findings challenge Western-centric assumptions of the “civic” fact-checking model, demonstrating that in polarized conflict zones, verification ceases to be a neutral technocratic practice and becomes a high-stakes political act where neutrality itself is weaponized.",
+  "raw_keywords": [
+    "fact-checking",
+    "Ethiopia",
+    "epistemic governance",
+    "donor-driven development",
+    "ethnic polarization",
+    "armed conflict",
+    "bias mitigation",
+    "trust calibration",
+    "authoritarian legacy",
+    "political transition"
+  ],
+  "title_en": "The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities",
+  "title_zh": "The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities",
+  "abstract_en": "This study examines the material and political conditions of Ethiopia’s nascent fact-checking ecosystem during a critical period of political transition and armed conflict. Drawing from the critical political economy of communication (CPEC), networked gatekeeping theory (NGT), and scholarship on epistemic governance, we investigate how verification practitioners navigate a doubly challenged environment defined by authoritarian legacies and ethnic polarization. Through a qualitative multiple-case study of three prominent organizations and in-depth interviews with practitioners, we identify three critical dynamics. First, findings reveal how the donor-driven “NGO model” dictates operational realities, creating a “project economy” and a severe linguistic divide that prioritizes legibility to Western funders over local accessibility. Second, the study documents “state mimicry,” demonstrating how the government co-opts the aesthetics of verification to construct a closed epistemic loop and act as a rival gatekeeper. Third, we foreground a “sociotechnical void” wherein, lacking automated bias-mitigation infrastructures, practitioners face the exhausting manual labor of trust calibration while battling the algorithmic visibility trap of global platforms. Our findings challenge Western-centric assumptions of the “civic” fact-checking model, demonstrating that in polarized conflict zones, verification ceases to be a neutral technocratic practice and becomes a high-stakes political act where neutrality itself is weaponized.",
+  "abstract_zh": "This study examines the material and political conditions of Ethiopia’s nascent fact-checking ecosystem during a critical period of political transition and armed conflict. Drawing from the critical political economy of communication (CPEC), networked gatekeeping theory (NGT), and scholarship on epistemic governance, we investigate how verification practitioners navigate a doubly challenged environment defined by authoritarian legacies and ethnic polarization. Through a qualitative multiple-case study of three prominent organizations and in-depth interviews with practitioners, we identify three critical dynamics. First, findings reveal how the donor-driven “NGO model” dictates operational realities, creating a “project economy” and a severe linguistic divide that prioritizes legibility to Western funders over local accessibility. Second, the study documents “state mimicry,” demonstrating how the government co-opts the aesthetics of verification to construct a closed epistemic loop and act as a rival gatekeeper. Third, we foreground a “sociotechnical void” wherein, lacking automated bias-mitigation infrastructures, practitioners face the exhausting manual labor of trust calibration while battling the algorithmic visibility trap of global platforms. Our findings challenge Western-centric assumptions of the “civic” fact-checking model, demonstrating that in polarized conflict zones, verification ceases to be a neutral technocratic practice and becomes a high-stakes political act where neutrality itself is weaponized.",
+  "keywords_en": [
+    "fact-checking",
+    "Ethiopia",
+    "epistemic governance",
+    "donor-driven development",
+    "ethnic polarization",
+    "armed conflict",
+    "bias mitigation",
+    "trust calibration",
+    "authoritarian legacy",
+    "political transition"
+  ],
+  "keywords_zh": [
+    "fact-checking",
+    "Ethiopia",
+    "epistemic governance",
+    "donor-driven development",
+    "ethnic polarization",
+    "armed conflict",
+    "bias mitigation",
+    "trust calibration",
+    "authoritarian legacy",
+    "political transition"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is fact-checking, Ethiopia, epistemic governance, donor-driven development. The abstract suggests a interview, case study, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is fact-checking, Ethiopia, epistemic governance, donor-driven development. The abstract suggests a interview, case study, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around fact-checking, Ethiopia, epistemic governance, donor-driven development, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around fact-checking, Ethiopia, epistemic governance, donor-driven development, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "interview",
+    "case study",
+    "computational analysis"
+  ],
+  "method_tags_en": [
+    "interview",
+    "case study",
+    "computational analysis"
+  ]
+}

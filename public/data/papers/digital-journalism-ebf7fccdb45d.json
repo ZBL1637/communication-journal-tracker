@@ -1,0 +1,81 @@
+{
+  "id": "digital-journalism-ebf7fccdb45d",
+  "doi": "10.1080/21670811.2026.2767016",
+  "url": "https://doi.org/10.1080/21670811.2026.2767016",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-11-27T03:41:14.000Z",
+  "authors": [
+    "Gregory Gondwe",
+    "Tuscaloosa",
+    "Alabama",
+    "USAb Berkman Klein",
+    "Harvard"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-02T17:08:55.178Z",
+  "language": "en",
+  "raw_title": "“Responsible AI,” Integrity, and the Foundations of Journalistic Trust",
+  "raw_abstract": "Digital media scholarship has thoroughly documented platform-related harms, including misinformation, bias, and opaque algorithmic governance. However, these approaches do not fully explain why AI-mediated systems that appear functional and compliant can still be considered untrustworthy. This study addresses this gap by developing an expanded understanding of integrity as a sociotechnical condition defined by the alignment of correctness, completeness, reconstructability, and contextual appropriateness across AI-mediated processes. Drawing on comparative case analysis, interviews with 36 media professionals in Tanzania and Zambia, and vignette-based evaluations, the study proposes a four-dimensional framework encompassing input, processing, storage, and contextual integrity. The findings show that journalists identify failures across all four dimensions but perceive contextual and storage failures as particularly damaging to trust because they undermine professional judgment, limit accountability, and make it difficult to reconstruct and justify editorial decisions. These findings suggest that technical functionality and compliance alone are insufficient to establish trust in AI-mediated media systems. The study contributes a framework for examining how integrity failures emerge across AI processes and how they shape journalistic trust, institutional legitimacy, and responsibility.",
+  "raw_keywords": [
+    "responsible AI",
+    "journalistic integrity",
+    "integrity framework",
+    "contextual integrity",
+    "storage integrity",
+    "reconstructability",
+    "editorial accountability",
+    "professional judgment",
+    "institutional legitimacy",
+    "media professionals",
+    "Tanzania",
+    "Zambia"
+  ],
+  "title_en": "“Responsible AI,” Integrity, and the Foundations of Journalistic Trust",
+  "title_zh": "“Responsible AI,” Integrity, and the Foundations of Journalistic Trust",
+  "abstract_en": "Digital media scholarship has thoroughly documented platform-related harms, including misinformation, bias, and opaque algorithmic governance. However, these approaches do not fully explain why AI-mediated systems that appear functional and compliant can still be considered untrustworthy. This study addresses this gap by developing an expanded understanding of integrity as a sociotechnical condition defined by the alignment of correctness, completeness, reconstructability, and contextual appropriateness across AI-mediated processes. Drawing on comparative case analysis, interviews with 36 media professionals in Tanzania and Zambia, and vignette-based evaluations, the study proposes a four-dimensional framework encompassing input, processing, storage, and contextual integrity. The findings show that journalists identify failures across all four dimensions but perceive contextual and storage failures as particularly damaging to trust because they undermine professional judgment, limit accountability, and make it difficult to reconstruct and justify editorial decisions. These findings suggest that technical functionality and compliance alone are insufficient to establish trust in AI-mediated media systems. The study contributes a framework for examining how integrity failures emerge across AI processes and how they shape journalistic trust, institutional legitimacy, and responsibility.",
+  "abstract_zh": "Digital media scholarship has thoroughly documented platform-related harms, including misinformation, bias, and opaque algorithmic governance. However, these approaches do not fully explain why AI-mediated systems that appear functional and compliant can still be considered untrustworthy. This study addresses this gap by developing an expanded understanding of integrity as a sociotechnical condition defined by the alignment of correctness, completeness, reconstructability, and contextual appropriateness across AI-mediated processes. Drawing on comparative case analysis, interviews with 36 media professionals in Tanzania and Zambia, and vignette-based evaluations, the study proposes a four-dimensional framework encompassing input, processing, storage, and contextual integrity. The findings show that journalists identify failures across all four dimensions but perceive contextual and storage failures as particularly damaging to trust because they undermine professional judgment, limit accountability, and make it difficult to reconstruct and justify editorial decisions. These findings suggest that technical functionality and compliance alone are insufficient to establish trust in AI-mediated media systems. The study contributes a framework for examining how integrity failures emerge across AI processes and how they shape journalistic trust, institutional legitimacy, and responsibility.",
+  "keywords_en": [
+    "responsible AI",
+    "journalistic integrity",
+    "integrity framework",
+    "contextual integrity",
+    "storage integrity",
+    "reconstructability",
+    "editorial accountability",
+    "professional judgment",
+    "institutional legitimacy",
+    "media professionals",
+    "Tanzania",
+    "Zambia"
+  ],
+  "keywords_zh": [
+    "responsible AI",
+    "journalistic integrity",
+    "integrity framework",
+    "contextual integrity",
+    "storage integrity",
+    "reconstructability",
+    "editorial accountability",
+    "professional judgment",
+    "institutional legitimacy",
+    "media professionals",
+    "Tanzania",
+    "Zambia"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies “Responsible AI,” Integrity, and the Foundations of Journalistic Trust. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is responsible AI, journalistic integrity, integrity framework, contextual integrity. The abstract suggests a interview, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies “Responsible AI,” Integrity, and the Foundations of Journalistic Trust. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is responsible AI, journalistic integrity, integrity framework, contextual integrity. The abstract suggests a interview, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around responsible AI, journalistic integrity, integrity framework, contextual integrity, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around responsible AI, journalistic integrity, integrity framework, contextual integrity, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "interview",
+    "computational analysis"
+  ],
+  "method_tags_en": [
+    "interview",
+    "computational analysis"
+  ]
+}

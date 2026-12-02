@@ -1,25 +1,104 @@
 {
-  "generatedAt": "2026-12-01T10:18:27.292Z",
+  "generatedAt": "2026-12-02T17:09:02.567Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 0,
-      "overview_en": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "hot_topics_en": [],
-      "hot_topics_zh": [],
-      "high_frequency_keywords": [],
-      "high_frequency_methods": []
+      "paperCount": 3,
+      "overview_en": "Across 3 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 3 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview, computational analysis to explain what these changes mean for communication.",
+      "hot_topics_en": [
+        "open-source investigation",
+        "investigative journalism",
+        "epistemic injustice",
+        "cultural hybridity",
+        "Nigeria"
+      ],
+      "hot_topics_zh": [
+        "open-source investigation",
+        "investigative journalism",
+        "epistemic injustice",
+        "cultural hybridity",
+        "Nigeria"
+      ],
+      "high_frequency_keywords": [
+        {
+          "label_en": "open-source investigation",
+          "label_zh": "open-source investigation",
+          "count": 1
+        },
+        {
+          "label_en": "investigative journalism",
+          "label_zh": "investigative journalism",
+          "count": 1
+        },
+        {
+          "label_en": "epistemic injustice",
+          "label_zh": "epistemic injustice",
+          "count": 1
+        },
+        {
+          "label_en": "cultural hybridity",
+          "label_zh": "cultural hybridity",
+          "count": 1
+        },
+        {
+          "label_en": "Nigeria",
+          "label_zh": "Nigeria",
+          "count": 1
+        },
+        {
+          "label_en": "Ghana",
+          "label_zh": "Ghana",
+          "count": 1
+        },
+        {
+          "label_en": "Liberia",
+          "label_zh": "Liberia",
+          "count": 1
+        },
+        {
+          "label_en": "fact-checking",
+          "label_zh": "fact-checking",
+          "count": 1
+        },
+        {
+          "label_en": "Ethiopia",
+          "label_zh": "Ethiopia",
+          "count": 1
+        },
+        {
+          "label_en": "epistemic governance",
+          "label_zh": "epistemic governance",
+          "count": 1
+        }
+      ],
+      "high_frequency_methods": [
+        {
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 3
+        },
+        {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
+          "count": 2
+        },
+        {
+          "label_en": "case study",
+          "label_zh": "case study",
+          "count": 1
+        }
+      ]
     },
     {
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 13,
-      "overview_en": "Across 13 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, review to explain what these changes mean for communication.",
-      "overview_zh": "Across 13 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, review to explain what these changes mean for communication.",
+      "paperCount": 16,
+      "overview_en": "Across 16 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "overview_zh": "Across 16 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
       "hot_topics_en": [
         "Political science",
         "The",
@@ -76,13 +155,13 @@
           "count": 2
         },
         {
-          "label_en": "Coming",
-          "label_zh": "Coming",
+          "label_en": "open-source investigation",
+          "label_zh": "open-source investigation",
           "count": 1
         },
         {
-          "label_en": "Together",
-          "label_zh": "Together",
+          "label_en": "investigative journalism",
+          "label_zh": "investigative journalism",
           "count": 1
         }
       ],
@@ -93,6 +172,21 @@
           "count": 11
         },
         {
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 4
+        },
+        {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
+          "count": 2
+        },
+        {
+          "label_en": "case study",
+          "label_zh": "case study",
+          "count": 1
+        },
+        {
           "label_en": "review",
           "label_zh": "review",
           "count": 1
@@ -101,11 +195,6 @@
           "label_en": "survey",
           "label_zh": "survey",
           "count": 1
-        },
-        {
-          "label_en": "interview",
-          "label_zh": "interview",
-          "count": 1
         }
       ]
     },
@@ -113,9 +202,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 160,
-      "overview_en": "Across 160 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 160 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 162,
+      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -191,16 +280,16 @@
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
+          "count": 24
+        },
+        {
+          "label_en": "interview",
+          "label_zh": "interview",
           "count": 22
         },
         {
           "label_en": "survey",
           "label_zh": "survey",
-          "count": 19
-        },
-        {
-          "label_en": "interview",
-          "label_zh": "interview",
           "count": 19
         },
         {
@@ -219,14 +308,14 @@
           "count": 7
         },
         {
-          "label_en": "discourse analysis",
-          "label_zh": "discourse analysis",
+          "label_en": "case study",
+          "label_zh": "case study",
           "count": 5
         },
         {
-          "label_en": "case study",
-          "label_zh": "case study",
-          "count": 4
+          "label_en": "discourse analysis",
+          "label_zh": "discourse analysis",
+          "count": 5
         },
         {
           "label_en": "network analysis",
@@ -294,7 +383,7 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 54,
+      "paperCount": 57,
       "topic_bias_en": [
         "Journalism",
         "Work (physics)",
@@ -311,13 +400,13 @@
         "mixed methods",
         "interview",
         "computational analysis",
-        "survey"
+        "case study"
       ],
       "method_bias_zh": [
         "mixed methods",
         "interview",
         "computational analysis",
-        "survey"
+        "case study"
       ]
     },
     {
@@ -406,7 +495,7 @@
     {
       "journalName": "International Journal of Press/Politics",
       "journalSlug": "international-journal-of-press-politics",
-      "paperCount": 9,
+      "paperCount": 8,
       "topic_bias_en": [
         "And",
         "The",
@@ -533,16 +622,16 @@
     {
       "label_en": "computational analysis",
       "label_zh": "computational analysis",
+      "count": 24
+    },
+    {
+      "label_en": "interview",
+      "label_zh": "interview",
       "count": 22
     },
     {
       "label_en": "survey",
       "label_zh": "survey",
-      "count": 19
-    },
-    {
-      "label_en": "interview",
-      "label_zh": "interview",
       "count": 19
     },
     {
@@ -561,14 +650,14 @@
       "count": 7
     },
     {
-      "label_en": "discourse analysis",
-      "label_zh": "discourse analysis",
+      "label_en": "case study",
+      "label_zh": "case study",
       "count": 5
     },
     {
-      "label_en": "case study",
-      "label_zh": "case study",
-      "count": 4
+      "label_en": "discourse analysis",
+      "label_zh": "discourse analysis",
+      "count": 5
     },
     {
       "label_en": "network analysis",

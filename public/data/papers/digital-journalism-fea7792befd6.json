@@ -1,0 +1,61 @@
+{
+  "id": "digital-journalism-fea7792befd6",
+  "doi": "10.1080/21670811.2026.2768479",
+  "url": "https://doi.org/10.1080/21670811.2026.2768479",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-11-29T04:18:17.000Z",
+  "authors": [
+    "Jonas Nyabor",
+    "Brian Ekdale"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-02T17:08:55.134Z",
+  "language": "en",
+  "raw_title": "Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice",
+  "raw_abstract": "Although more and more journalists are engaging in open-source investigation (OSINV) globally, its institutionalization remains uneven and contingent. While most OSINV scholarship focuses on Global North contexts and experiences, this study examines the institutionalization of OSINV in West Africa. Drawing on interviews with journalists in Nigeria, Ghana and Liberia, this study finds that the adoption of OSINV is not only shaped by significant structural and infrastructural constraints but also by OSINV tools that rarely reflect their investigative needs, producing forms of epistemic injustice. Journalists in response engage in collaboration, improvisation and hybridisation practices to adapt OSINV to fit their local contexts. We argue that in such disadvantaged contexts, journalists face an investigative double bind where the very tools designed to support journalistic work simultaneously contribute to the journalists’ marginalisation and complicate the institutionalization process itself.",
+  "raw_keywords": [
+    "open-source investigation",
+    "investigative journalism",
+    "epistemic injustice",
+    "cultural hybridity",
+    "Nigeria",
+    "Ghana",
+    "Liberia"
+  ],
+  "title_en": "Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice",
+  "title_zh": "Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice",
+  "abstract_en": "Although more and more journalists are engaging in open-source investigation (OSINV) globally, its institutionalization remains uneven and contingent. While most OSINV scholarship focuses on Global North contexts and experiences, this study examines the institutionalization of OSINV in West Africa. Drawing on interviews with journalists in Nigeria, Ghana and Liberia, this study finds that the adoption of OSINV is not only shaped by significant structural and infrastructural constraints but also by OSINV tools that rarely reflect their investigative needs, producing forms of epistemic injustice. Journalists in response engage in collaboration, improvisation and hybridisation practices to adapt OSINV to fit their local contexts. We argue that in such disadvantaged contexts, journalists face an investigative double bind where the very tools designed to support journalistic work simultaneously contribute to the journalists’ marginalisation and complicate the institutionalization process itself.",
+  "abstract_zh": "Although more and more journalists are engaging in open-source investigation (OSINV) globally, its institutionalization remains uneven and contingent. While most OSINV scholarship focuses on Global North contexts and experiences, this study examines the institutionalization of OSINV in West Africa. Drawing on interviews with journalists in Nigeria, Ghana and Liberia, this study finds that the adoption of OSINV is not only shaped by significant structural and infrastructural constraints but also by OSINV tools that rarely reflect their investigative needs, producing forms of epistemic injustice. Journalists in response engage in collaboration, improvisation and hybridisation practices to adapt OSINV to fit their local contexts. We argue that in such disadvantaged contexts, journalists face an investigative double bind where the very tools designed to support journalistic work simultaneously contribute to the journalists’ marginalisation and complicate the institutionalization process itself.",
+  "keywords_en": [
+    "open-source investigation",
+    "investigative journalism",
+    "epistemic injustice",
+    "cultural hybridity",
+    "Nigeria",
+    "Ghana",
+    "Liberia"
+  ],
+  "keywords_zh": [
+    "open-source investigation",
+    "investigative journalism",
+    "epistemic injustice",
+    "cultural hybridity",
+    "Nigeria",
+    "Ghana",
+    "Liberia"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is open-source investigation, investigative journalism, epistemic injustice, cultural hybridity. The abstract suggests a interview approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is open-source investigation, investigative journalism, epistemic injustice, cultural hybridity. The abstract suggests a interview approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around open-source investigation, investigative journalism, epistemic injustice, cultural hybridity, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around open-source investigation, investigative journalism, epistemic injustice, cultural hybridity, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "interview"
+  ],
+  "method_tags_en": [
+    "interview"
+  ]
+}
