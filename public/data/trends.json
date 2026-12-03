@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:09:02.567Z",
+  "generatedAt": "2026-12-03T21:16:13.219Z",
   "snapshots": [
     {
       "key": "7d",
@@ -96,29 +96,24 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 16,
-      "overview_en": "Across 16 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
-      "overview_zh": "Across 16 papers, the most visible themes are Political science, The, And. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "paperCount": 14,
+      "overview_en": "Across 14 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "overview_zh": "Across 14 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "Political science",
         "The",
         "And",
         "Journalism",
-        "Public relations"
+        "Public relations",
+        "Political science"
       ],
       "hot_topics_zh": [
-        "Political science",
         "The",
         "And",
         "Journalism",
-        "Public relations"
+        "Public relations",
+        "Political science"
       ],
       "high_frequency_keywords": [
-        {
-          "label_en": "Political science",
-          "label_zh": "Political science",
-          "count": 4
-        },
         {
           "label_en": "The",
           "label_zh": "The",
@@ -140,18 +135,13 @@
           "count": 2
         },
         {
+          "label_en": "Political science",
+          "label_zh": "Political science",
+          "count": 2
+        },
+        {
           "label_en": "Computer science",
           "label_zh": "Computer science",
-          "count": 2
-        },
-        {
-          "label_en": "Sociology",
-          "label_zh": "Sociology",
-          "count": 2
-        },
-        {
-          "label_en": "Politics",
-          "label_zh": "Politics",
           "count": 2
         },
         {
@@ -163,18 +153,28 @@
           "label_en": "investigative journalism",
           "label_zh": "investigative journalism",
           "count": 1
+        },
+        {
+          "label_en": "epistemic injustice",
+          "label_zh": "epistemic injustice",
+          "count": 1
+        },
+        {
+          "label_en": "cultural hybridity",
+          "label_zh": "cultural hybridity",
+          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 11
+          "count": 10
         },
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 4
+          "count": 3
         },
         {
           "label_en": "computational analysis",
@@ -190,11 +190,6 @@
           "label_en": "review",
           "label_zh": "review",
           "count": 1
-        },
-        {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 1
         }
       ]
     },
@@ -202,9 +197,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 162,
-      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -308,14 +303,14 @@
           "count": 7
         },
         {
-          "label_en": "case study",
-          "label_zh": "case study",
-          "count": 5
-        },
-        {
           "label_en": "discourse analysis",
           "label_zh": "discourse analysis",
           "count": 5
+        },
+        {
+          "label_en": "case study",
+          "label_zh": "case study",
+          "count": 4
         },
         {
           "label_en": "network analysis",
@@ -495,7 +490,7 @@
     {
       "journalName": "International Journal of Press/Politics",
       "journalSlug": "international-journal-of-press-politics",
-      "paperCount": 8,
+      "paperCount": 7,
       "topic_bias_en": [
         "And",
         "The",
@@ -650,14 +645,14 @@
       "count": 7
     },
     {
-      "label_en": "case study",
-      "label_zh": "case study",
-      "count": 5
-    },
-    {
       "label_en": "discourse analysis",
       "label_zh": "discourse analysis",
       "count": 5
+    },
+    {
+      "label_en": "case study",
+      "label_zh": "case study",
+      "count": 4
     },
     {
       "label_en": "network analysis",
