@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T10:53:02.379Z",
+  "generatedAt": "2026-12-05T03:14:36.461Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 3,
-      "overview_en": "Across 3 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 3 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 1,
+      "overview_en": "Across 1 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview to explain what these changes mean for communication.",
+      "overview_zh": "Across 1 papers, the most visible themes are open-source investigation, investigative journalism, epistemic injustice. Researchers most often rely on interview to explain what these changes mean for communication.",
       "hot_topics_en": [
         "open-source investigation",
         "investigative journalism",
@@ -57,37 +57,12 @@
           "label_en": "Liberia",
           "label_zh": "Liberia",
           "count": 1
-        },
-        {
-          "label_en": "fact-checking",
-          "label_zh": "fact-checking",
-          "count": 1
-        },
-        {
-          "label_en": "Ethiopia",
-          "label_zh": "Ethiopia",
-          "count": 1
-        },
-        {
-          "label_en": "epistemic governance",
-          "label_zh": "epistemic governance",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 3
-        },
-        {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
-          "count": 2
-        },
-        {
-          "label_en": "case study",
-          "label_zh": "case study",
           "count": 1
         }
       ]
@@ -96,9 +71,9 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 14,
-      "overview_en": "Across 14 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
-      "overview_zh": "Across 14 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "paperCount": 13,
+      "overview_en": "Across 13 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "overview_zh": "Across 13 papers, the most visible themes are The, And, Journalism. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
       "hot_topics_en": [
         "The",
         "And",
@@ -140,11 +115,6 @@
           "count": 2
         },
         {
-          "label_en": "Computer science",
-          "label_zh": "Computer science",
-          "count": 2
-        },
-        {
           "label_en": "open-source investigation",
           "label_zh": "open-source investigation",
           "count": 1
@@ -163,13 +133,18 @@
           "label_en": "cultural hybridity",
           "label_zh": "cultural hybridity",
           "count": 1
+        },
+        {
+          "label_en": "Nigeria",
+          "label_zh": "Nigeria",
+          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 10
+          "count": 9
         },
         {
           "label_en": "interview",
