@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:57:06.150Z",
+  "generatedAt": "2026-12-08T07:21:35.680Z",
   "snapshots": [
     {
       "key": "7d",
@@ -118,9 +118,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 161,
-      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 159,
+      "overview_en": "Across 159 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 159 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -159,7 +159,7 @@
         {
           "label_en": "Social media",
           "label_zh": "Social media",
-          "count": 21
+          "count": 19
         },
         {
           "label_en": "Political science",
@@ -216,7 +216,7 @@
         {
           "label_en": "content analysis",
           "label_zh": "content analysis",
-          "count": 10
+          "count": 9
         },
         {
           "label_en": "review",
@@ -270,7 +270,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 45,
+      "paperCount": 43,
       "topic_bias_en": [
         "Politics",
         "Social media",
@@ -491,7 +491,7 @@
     {
       "label_en": "Social media",
       "label_zh": "Social media",
-      "count": 21
+      "count": 19
     },
     {
       "label_en": "Political science",
@@ -524,8 +524,8 @@
       "count": 8
     },
     {
-      "label_en": "Misinformation",
-      "label_zh": "Misinformation",
+      "label_en": "Perception",
+      "label_zh": "Perception",
       "count": 7
     }
   ],
@@ -558,7 +558,7 @@
     {
       "label_en": "content analysis",
       "label_zh": "content analysis",
-      "count": 10
+      "count": 9
     },
     {
       "label_en": "review",
