@@ -1,38 +1,112 @@
 {
-  "generatedAt": "2026-12-08T07:21:35.680Z",
+  "generatedAt": "2026-12-09T06:17:38.272Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 0,
-      "overview_en": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "hot_topics_en": [],
-      "hot_topics_zh": [],
-      "high_frequency_keywords": [],
-      "high_frequency_methods": []
+      "paperCount": 2,
+      "overview_en": "Across 2 papers, the most visible themes are news recommender systems, algorithmic transparency, news credibility. Researchers most often rely on experiment, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 2 papers, the most visible themes are news recommender systems, algorithmic transparency, news credibility. Researchers most often rely on experiment, computational analysis to explain what these changes mean for communication.",
+      "hot_topics_en": [
+        "news recommender systems",
+        "algorithmic transparency",
+        "news credibility",
+        "epistemic agency",
+        "user perception"
+      ],
+      "hot_topics_zh": [
+        "news recommender systems",
+        "algorithmic transparency",
+        "news credibility",
+        "epistemic agency",
+        "user perception"
+      ],
+      "high_frequency_keywords": [
+        {
+          "label_en": "news recommender systems",
+          "label_zh": "news recommender systems",
+          "count": 1
+        },
+        {
+          "label_en": "algorithmic transparency",
+          "label_zh": "algorithmic transparency",
+          "count": 1
+        },
+        {
+          "label_en": "news credibility",
+          "label_zh": "news credibility",
+          "count": 1
+        },
+        {
+          "label_en": "epistemic agency",
+          "label_zh": "epistemic agency",
+          "count": 1
+        },
+        {
+          "label_en": "user perception",
+          "label_zh": "user perception",
+          "count": 1
+        },
+        {
+          "label_en": "algorithmic democracy",
+          "label_zh": "algorithmic democracy",
+          "count": 1
+        },
+        {
+          "label_en": "algorithmic gatekeeping",
+          "label_zh": "algorithmic gatekeeping",
+          "count": 1
+        },
+        {
+          "label_en": "large language models",
+          "label_zh": "large language models",
+          "count": 1
+        },
+        {
+          "label_en": "algorithmic bias",
+          "label_zh": "algorithmic bias",
+          "count": 1
+        },
+        {
+          "label_en": "racial bias",
+          "label_zh": "racial bias",
+          "count": 1
+        }
+      ],
+      "high_frequency_methods": [
+        {
+          "label_en": "experiment",
+          "label_zh": "experiment",
+          "count": 2
+        },
+        {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
+          "count": 2
+        }
+      ]
     },
     {
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 11,
-      "overview_en": "Across 11 papers, the most visible themes are The, And, open-source investigation. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
-      "overview_zh": "Across 11 papers, the most visible themes are The, And, open-source investigation. Researchers most often rely on mixed methods, interview to explain what these changes mean for communication.",
+      "paperCount": 13,
+      "overview_en": "Across 13 papers, the most visible themes are The, And, news recommender systems. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 13 papers, the most visible themes are The, And, news recommender systems. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "The",
         "And",
-        "open-source investigation",
-        "investigative journalism",
-        "epistemic injustice"
+        "news recommender systems",
+        "algorithmic transparency",
+        "news credibility"
       ],
       "hot_topics_zh": [
         "The",
         "And",
-        "open-source investigation",
-        "investigative journalism",
-        "epistemic injustice"
+        "news recommender systems",
+        "algorithmic transparency",
+        "news credibility"
       ],
       "high_frequency_keywords": [
         {
@@ -46,43 +120,43 @@
           "count": 2
         },
         {
-          "label_en": "open-source investigation",
-          "label_zh": "open-source investigation",
+          "label_en": "news recommender systems",
+          "label_zh": "news recommender systems",
           "count": 1
         },
         {
-          "label_en": "investigative journalism",
-          "label_zh": "investigative journalism",
+          "label_en": "algorithmic transparency",
+          "label_zh": "algorithmic transparency",
           "count": 1
         },
         {
-          "label_en": "epistemic injustice",
-          "label_zh": "epistemic injustice",
+          "label_en": "news credibility",
+          "label_zh": "news credibility",
           "count": 1
         },
         {
-          "label_en": "cultural hybridity",
-          "label_zh": "cultural hybridity",
+          "label_en": "epistemic agency",
+          "label_zh": "epistemic agency",
           "count": 1
         },
         {
-          "label_en": "Nigeria",
-          "label_zh": "Nigeria",
+          "label_en": "user perception",
+          "label_zh": "user perception",
           "count": 1
         },
         {
-          "label_en": "Ghana",
-          "label_zh": "Ghana",
+          "label_en": "algorithmic democracy",
+          "label_zh": "algorithmic democracy",
           "count": 1
         },
         {
-          "label_en": "Liberia",
-          "label_zh": "Liberia",
+          "label_en": "algorithmic gatekeeping",
+          "label_zh": "algorithmic gatekeeping",
           "count": 1
         },
         {
-          "label_en": "fact-checking",
-          "label_zh": "fact-checking",
+          "label_en": "large language models",
+          "label_zh": "large language models",
           "count": 1
         }
       ],
@@ -93,13 +167,18 @@
           "count": 7
         },
         {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
+          "count": 4
+        },
+        {
           "label_en": "interview",
           "label_zh": "interview",
           "count": 3
         },
         {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
+          "label_en": "experiment",
+          "label_zh": "experiment",
           "count": 2
         },
         {
@@ -118,9 +197,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 159,
-      "overview_en": "Across 159 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 159 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -196,7 +275,7 @@
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 24
+          "count": 26
         },
         {
           "label_en": "interview",
@@ -204,14 +283,14 @@
           "count": 22
         },
         {
+          "label_en": "experiment",
+          "label_zh": "experiment",
+          "count": 20
+        },
+        {
           "label_en": "survey",
           "label_zh": "survey",
           "count": 19
-        },
-        {
-          "label_en": "experiment",
-          "label_zh": "experiment",
-          "count": 18
         },
         {
           "label_en": "content analysis",
@@ -299,7 +378,7 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 57,
+      "paperCount": 59,
       "topic_bias_en": [
         "Journalism",
         "Work (physics)",
@@ -316,13 +395,13 @@
         "mixed methods",
         "interview",
         "computational analysis",
-        "case study"
+        "experiment"
       ],
       "method_bias_zh": [
         "mixed methods",
         "interview",
         "computational analysis",
-        "case study"
+        "experiment"
       ]
     },
     {
@@ -538,7 +617,7 @@
     {
       "label_en": "computational analysis",
       "label_zh": "computational analysis",
-      "count": 24
+      "count": 26
     },
     {
       "label_en": "interview",
@@ -546,14 +625,14 @@
       "count": 22
     },
     {
+      "label_en": "experiment",
+      "label_zh": "experiment",
+      "count": 20
+    },
+    {
       "label_en": "survey",
       "label_zh": "survey",
       "count": 19
-    },
-    {
-      "label_en": "experiment",
-      "label_zh": "experiment",
-      "count": 18
     },
     {
       "label_en": "content analysis",

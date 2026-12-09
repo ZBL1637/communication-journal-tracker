@@ -1,0 +1,68 @@
+{
+  "id": "digital-journalism-e4d923c7e384",
+  "doi": "10.1080/21670811.2026.2769334",
+  "url": "https://doi.org/10.1080/21670811.2026.2769334",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-12-02T11:24:08.000Z",
+  "authors": [
+    "Jacob A. Long",
+    "Shamira McCray",
+    "Ertan Ağaoğlu",
+    "Chinwendu Praise Akalonu",
+    "Jingyi Xiao",
+    "Chinwendu P. Akalonu",
+    "Jacob A. Long Shamira McCray Ertan Ağaoğlu Chinwendu P. Akalonu Jingyi Xiao",
+    "South Carolina",
+    "United States",
+    "of America"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-09T06:17:33.203Z",
+  "language": "en",
+  "raw_title": "Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection",
+  "raw_abstract": "The use of AI in news production represents a new form of algorithmic gatekeeping, but whether these systems replicate, reduce, or introduce new patterns of bias remains unclear. This study tests how large language models function as editorial gatekeepers by examining their selection of missing persons cases for news coverage. Through computational experiments manipulating how demographic information is presented, we find that models consistently select cases labeled “Black” at higher rates than those labeled “White,” “Latino,” or “Asian,” differing from the “Missing White Woman Syndrome” pattern documented in human journalism. This preference appears primarily when race is signaled explicitly rather than when solely connoted through stereotypic names. Models also prioritize cases involving female victims, children, and violence, with substantial variation across models. These results show that AI is not reproducing all biases in its training data, but nonetheless retains bias of a different kind. The findings show the need for caution and model-specific evaluation as well as the difficulty in anticipating AI behavior in realistic settings.",
+  "raw_keywords": [
+    "algorithmic gatekeeping",
+    "large language models",
+    "algorithmic bias",
+    "racial bias",
+    "gender bias",
+    "media coverage of violence"
+  ],
+  "title_en": "Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection",
+  "title_zh": "Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection",
+  "abstract_en": "The use of AI in news production represents a new form of algorithmic gatekeeping, but whether these systems replicate, reduce, or introduce new patterns of bias remains unclear. This study tests how large language models function as editorial gatekeepers by examining their selection of missing persons cases for news coverage. Through computational experiments manipulating how demographic information is presented, we find that models consistently select cases labeled “Black” at higher rates than those labeled “White,” “Latino,” or “Asian,” differing from the “Missing White Woman Syndrome” pattern documented in human journalism. This preference appears primarily when race is signaled explicitly rather than when solely connoted through stereotypic names. Models also prioritize cases involving female victims, children, and violence, with substantial variation across models. These results show that AI is not reproducing all biases in its training data, but nonetheless retains bias of a different kind. The findings show the need for caution and model-specific evaluation as well as the difficulty in anticipating AI behavior in realistic settings.",
+  "abstract_zh": "The use of AI in news production represents a new form of algorithmic gatekeeping, but whether these systems replicate, reduce, or introduce new patterns of bias remains unclear. This study tests how large language models function as editorial gatekeepers by examining their selection of missing persons cases for news coverage. Through computational experiments manipulating how demographic information is presented, we find that models consistently select cases labeled “Black” at higher rates than those labeled “White,” “Latino,” or “Asian,” differing from the “Missing White Woman Syndrome” pattern documented in human journalism. This preference appears primarily when race is signaled explicitly rather than when solely connoted through stereotypic names. Models also prioritize cases involving female victims, children, and violence, with substantial variation across models. These results show that AI is not reproducing all biases in its training data, but nonetheless retains bias of a different kind. The findings show the need for caution and model-specific evaluation as well as the difficulty in anticipating AI behavior in realistic settings.",
+  "keywords_en": [
+    "algorithmic gatekeeping",
+    "large language models",
+    "algorithmic bias",
+    "racial bias",
+    "gender bias",
+    "media coverage of violence"
+  ],
+  "keywords_zh": [
+    "algorithmic gatekeeping",
+    "large language models",
+    "algorithmic bias",
+    "racial bias",
+    "gender bias",
+    "media coverage of violence"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is algorithmic gatekeeping, large language models, algorithmic bias, racial bias. The abstract suggests a experiment, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is algorithmic gatekeeping, large language models, algorithmic bias, racial bias. The abstract suggests a experiment, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around algorithmic gatekeeping, large language models, algorithmic bias, racial bias, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around algorithmic gatekeeping, large language models, algorithmic bias, racial bias, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "experiment",
+    "computational analysis"
+  ],
+  "method_tags_en": [
+    "experiment",
+    "computational analysis"
+  ]
+}

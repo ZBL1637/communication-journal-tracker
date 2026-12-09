@@ -1,0 +1,71 @@
+{
+  "id": "digital-journalism-4e6cd691c349",
+  "doi": "10.1080/21670811.2026.2772417",
+  "url": "https://doi.org/10.1080/21670811.2026.2772417",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-12-03T05:46:40.000Z",
+  "authors": [
+    "Willem Buyens",
+    "Steve Paulussen",
+    "Michelle Kulig",
+    "Raphaël Tuor",
+    "Manuel Puppis",
+    "Hilde Van",
+    "den Bulck",
+    "Antwerp",
+    "Belgiumb",
+    "Fribourg",
+    "Switzerlandc Drexel",
+    "Philadelphia",
+    "USA"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-09T06:17:33.176Z",
+  "language": "en",
+  "raw_title": "Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency",
+  "raw_abstract": "Online news is increasingly recommended to users by automated systems. These algorithmic news recommender systems (NRS) determine which news is relevant for individual users, based on their preferences, behavior, peer filtering, context and content-specific features. Because of the increasing use of NRS and scientific scrutiny of their democratic role, this paper studies the effect of transparency and control cues in their design on users’ perceptions of news credibility and relevance. These cues inform users of the workings of the algorithm and enable them to adjust it, thus enhancing their epistemic agency. Based on an online experiment with a representative sample of adult citizens in Belgium and Switzerland (N = 3,076), findings show no significant effect of these cues on perceived news credibility and relevance. Nevertheless, transparency and control cues do translate into higher perceptions of transparency and control in the NRS, highlighting their effectiveness in enhancing users’ recognition of increased epistemic agency.",
+  "raw_keywords": [
+    "news recommender systems",
+    "algorithmic transparency",
+    "news credibility",
+    "epistemic agency",
+    "user perception",
+    "algorithmic democracy"
+  ],
+  "title_en": "Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency",
+  "title_zh": "Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency",
+  "abstract_en": "Online news is increasingly recommended to users by automated systems. These algorithmic news recommender systems (NRS) determine which news is relevant for individual users, based on their preferences, behavior, peer filtering, context and content-specific features. Because of the increasing use of NRS and scientific scrutiny of their democratic role, this paper studies the effect of transparency and control cues in their design on users’ perceptions of news credibility and relevance. These cues inform users of the workings of the algorithm and enable them to adjust it, thus enhancing their epistemic agency. Based on an online experiment with a representative sample of adult citizens in Belgium and Switzerland (N = 3,076), findings show no significant effect of these cues on perceived news credibility and relevance. Nevertheless, transparency and control cues do translate into higher perceptions of transparency and control in the NRS, highlighting their effectiveness in enhancing users’ recognition of increased epistemic agency.",
+  "abstract_zh": "Online news is increasingly recommended to users by automated systems. These algorithmic news recommender systems (NRS) determine which news is relevant for individual users, based on their preferences, behavior, peer filtering, context and content-specific features. Because of the increasing use of NRS and scientific scrutiny of their democratic role, this paper studies the effect of transparency and control cues in their design on users’ perceptions of news credibility and relevance. These cues inform users of the workings of the algorithm and enable them to adjust it, thus enhancing their epistemic agency. Based on an online experiment with a representative sample of adult citizens in Belgium and Switzerland (N = 3,076), findings show no significant effect of these cues on perceived news credibility and relevance. Nevertheless, transparency and control cues do translate into higher perceptions of transparency and control in the NRS, highlighting their effectiveness in enhancing users’ recognition of increased epistemic agency.",
+  "keywords_en": [
+    "news recommender systems",
+    "algorithmic transparency",
+    "news credibility",
+    "epistemic agency",
+    "user perception",
+    "algorithmic democracy"
+  ],
+  "keywords_zh": [
+    "news recommender systems",
+    "algorithmic transparency",
+    "news credibility",
+    "epistemic agency",
+    "user perception",
+    "algorithmic democracy"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is news recommender systems, algorithmic transparency, news credibility, epistemic agency. The abstract suggests a experiment, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is news recommender systems, algorithmic transparency, news credibility, epistemic agency. The abstract suggests a experiment, computational analysis approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around news recommender systems, algorithmic transparency, news credibility, epistemic agency, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around news recommender systems, algorithmic transparency, news credibility, epistemic agency, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "experiment",
+    "computational analysis"
+  ],
+  "method_tags_en": [
+    "experiment",
+    "computational analysis"
+  ]
+}
