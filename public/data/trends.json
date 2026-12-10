@@ -1,89 +1,89 @@
 {
-  "generatedAt": "2026-12-09T06:17:38.272Z",
+  "generatedAt": "2026-12-10T10:04:39.723Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
       "paperCount": 2,
-      "overview_en": "Across 2 papers, the most visible themes are news recommender systems, algorithmic transparency, news credibility. Researchers most often rely on experiment, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 2 papers, the most visible themes are news recommender systems, algorithmic transparency, news credibility. Researchers most often rely on experiment, computational analysis to explain what these changes mean for communication.",
+      "overview_en": "Across 2 papers, the most visible themes are automated content moderation, disinformation detection, AI self-awareness. Researchers most often rely on computational analysis, experiment to explain what these changes mean for communication.",
+      "overview_zh": "Across 2 papers, the most visible themes are automated content moderation, disinformation detection, AI self-awareness. Researchers most often rely on computational analysis, experiment to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "news recommender systems",
-        "algorithmic transparency",
-        "news credibility",
-        "epistemic agency",
-        "user perception"
+        "automated content moderation",
+        "disinformation detection",
+        "AI self-awareness",
+        "artificial general intelligence",
+        "superintelligence"
       ],
       "hot_topics_zh": [
-        "news recommender systems",
-        "algorithmic transparency",
-        "news credibility",
-        "epistemic agency",
-        "user perception"
+        "automated content moderation",
+        "disinformation detection",
+        "AI self-awareness",
+        "artificial general intelligence",
+        "superintelligence"
       ],
       "high_frequency_keywords": [
         {
-          "label_en": "news recommender systems",
-          "label_zh": "news recommender systems",
+          "label_en": "automated content moderation",
+          "label_zh": "automated content moderation",
           "count": 1
         },
         {
-          "label_en": "algorithmic transparency",
-          "label_zh": "algorithmic transparency",
+          "label_en": "disinformation detection",
+          "label_zh": "disinformation detection",
           "count": 1
         },
         {
-          "label_en": "news credibility",
-          "label_zh": "news credibility",
+          "label_en": "AI self-awareness",
+          "label_zh": "AI self-awareness",
           "count": 1
         },
         {
-          "label_en": "epistemic agency",
-          "label_zh": "epistemic agency",
+          "label_en": "artificial general intelligence",
+          "label_zh": "artificial general intelligence",
           "count": 1
         },
         {
-          "label_en": "user perception",
-          "label_zh": "user perception",
+          "label_en": "superintelligence",
+          "label_zh": "superintelligence",
           "count": 1
         },
         {
-          "label_en": "algorithmic democracy",
-          "label_zh": "algorithmic democracy",
+          "label_en": "explainability",
+          "label_zh": "explainability",
           "count": 1
         },
         {
-          "label_en": "algorithmic gatekeeping",
-          "label_zh": "algorithmic gatekeeping",
+          "label_en": "transparency",
+          "label_zh": "transparency",
           "count": 1
         },
         {
-          "label_en": "large language models",
-          "label_zh": "large language models",
+          "label_en": "EU AI Act",
+          "label_zh": "EU AI Act",
           "count": 1
         },
         {
-          "label_en": "algorithmic bias",
-          "label_zh": "algorithmic bias",
+          "label_en": "democratic trust",
+          "label_zh": "democratic trust",
           "count": 1
         },
         {
-          "label_en": "racial bias",
-          "label_zh": "racial bias",
+          "label_en": "accountability",
+          "label_zh": "accountability",
           "count": 1
         }
       ],
       "high_frequency_methods": [
         {
-          "label_en": "experiment",
-          "label_zh": "experiment",
-          "count": 2
-        },
-        {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
           "count": 2
+        },
+        {
+          "label_en": "experiment",
+          "label_zh": "experiment",
+          "count": 1
         }
       ]
     },
@@ -92,21 +92,21 @@
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
       "paperCount": 13,
-      "overview_en": "Across 13 papers, the most visible themes are The, And, news recommender systems. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 13 papers, the most visible themes are The, And, news recommender systems. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_en": "Across 13 papers, the most visible themes are The, And, automated content moderation. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 13 papers, the most visible themes are The, And, automated content moderation. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "The",
         "And",
-        "news recommender systems",
-        "algorithmic transparency",
-        "news credibility"
+        "automated content moderation",
+        "disinformation detection",
+        "AI self-awareness"
       ],
       "hot_topics_zh": [
         "The",
         "And",
-        "news recommender systems",
-        "algorithmic transparency",
-        "news credibility"
+        "automated content moderation",
+        "disinformation detection",
+        "AI self-awareness"
       ],
       "high_frequency_keywords": [
         {
@@ -120,43 +120,43 @@
           "count": 2
         },
         {
-          "label_en": "news recommender systems",
-          "label_zh": "news recommender systems",
+          "label_en": "automated content moderation",
+          "label_zh": "automated content moderation",
           "count": 1
         },
         {
-          "label_en": "algorithmic transparency",
-          "label_zh": "algorithmic transparency",
+          "label_en": "disinformation detection",
+          "label_zh": "disinformation detection",
           "count": 1
         },
         {
-          "label_en": "news credibility",
-          "label_zh": "news credibility",
+          "label_en": "AI self-awareness",
+          "label_zh": "AI self-awareness",
           "count": 1
         },
         {
-          "label_en": "epistemic agency",
-          "label_zh": "epistemic agency",
+          "label_en": "artificial general intelligence",
+          "label_zh": "artificial general intelligence",
           "count": 1
         },
         {
-          "label_en": "user perception",
-          "label_zh": "user perception",
+          "label_en": "superintelligence",
+          "label_zh": "superintelligence",
           "count": 1
         },
         {
-          "label_en": "algorithmic democracy",
-          "label_zh": "algorithmic democracy",
+          "label_en": "explainability",
+          "label_zh": "explainability",
           "count": 1
         },
         {
-          "label_en": "algorithmic gatekeeping",
-          "label_zh": "algorithmic gatekeeping",
+          "label_en": "transparency",
+          "label_zh": "transparency",
           "count": 1
         },
         {
-          "label_en": "large language models",
-          "label_zh": "large language models",
+          "label_en": "EU AI Act",
+          "label_zh": "EU AI Act",
           "count": 1
         }
       ],
@@ -164,12 +164,12 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 7
+          "count": 6
         },
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 4
+          "count": 5
         },
         {
           "label_en": "interview",
@@ -197,9 +197,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 161,
-      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 162,
+      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -275,7 +275,7 @@
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 26
+          "count": 27
         },
         {
           "label_en": "interview",
@@ -349,7 +349,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 43,
+      "paperCount": 44,
       "topic_bias_en": [
         "Politics",
         "Social media",
@@ -617,7 +617,7 @@
     {
       "label_en": "computational analysis",
       "label_zh": "computational analysis",
-      "count": 26
+      "count": 27
     },
     {
       "label_en": "interview",
