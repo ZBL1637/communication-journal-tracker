@@ -1,88 +1,93 @@
 {
-  "generatedAt": "2026-12-10T10:04:39.723Z",
+  "generatedAt": "2026-12-11T11:16:44.734Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 2,
-      "overview_en": "Across 2 papers, the most visible themes are automated content moderation, disinformation detection, AI self-awareness. Researchers most often rely on computational analysis, experiment to explain what these changes mean for communication.",
-      "overview_zh": "Across 2 papers, the most visible themes are automated content moderation, disinformation detection, AI self-awareness. Researchers most often rely on computational analysis, experiment to explain what these changes mean for communication.",
+      "paperCount": 3,
+      "overview_en": "Across 3 papers, the most visible themes are Political, Violence, Against. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 3 papers, the most visible themes are Political, Violence, Against. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "automated content moderation",
-        "disinformation detection",
-        "AI self-awareness",
-        "artificial general intelligence",
-        "superintelligence"
+        "Political",
+        "Violence",
+        "Against",
+        "Women",
+        "And"
       ],
       "hot_topics_zh": [
-        "automated content moderation",
-        "disinformation detection",
-        "AI self-awareness",
-        "artificial general intelligence",
-        "superintelligence"
+        "Political",
+        "Violence",
+        "Against",
+        "Women",
+        "And"
       ],
       "high_frequency_keywords": [
         {
-          "label_en": "automated content moderation",
-          "label_zh": "automated content moderation",
+          "label_en": "Political",
+          "label_zh": "Political",
           "count": 1
         },
         {
-          "label_en": "disinformation detection",
-          "label_zh": "disinformation detection",
+          "label_en": "Violence",
+          "label_zh": "Violence",
           "count": 1
         },
         {
-          "label_en": "AI self-awareness",
-          "label_zh": "AI self-awareness",
+          "label_en": "Against",
+          "label_zh": "Against",
           "count": 1
         },
         {
-          "label_en": "artificial general intelligence",
-          "label_zh": "artificial general intelligence",
+          "label_en": "Women",
+          "label_zh": "Women",
           "count": 1
         },
         {
-          "label_en": "superintelligence",
-          "label_zh": "superintelligence",
+          "label_en": "And",
+          "label_zh": "And",
           "count": 1
         },
         {
-          "label_en": "explainability",
-          "label_zh": "explainability",
+          "label_en": "Democratic",
+          "label_zh": "Democratic",
           "count": 1
         },
         {
-          "label_en": "transparency",
-          "label_zh": "transparency",
+          "label_en": "sense of belonging",
+          "label_zh": "sense of belonging",
           "count": 1
         },
         {
-          "label_en": "EU AI Act",
-          "label_zh": "EU AI Act",
+          "label_en": "role orientation",
+          "label_zh": "role orientation",
           "count": 1
         },
         {
-          "label_en": "democratic trust",
-          "label_zh": "democratic trust",
+          "label_en": "perceived autonomy",
+          "label_zh": "perceived autonomy",
           "count": 1
         },
         {
-          "label_en": "accountability",
-          "label_zh": "accountability",
+          "label_en": "alternative media",
+          "label_zh": "alternative media",
           "count": 1
         }
       ],
       "high_frequency_methods": [
         {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
-          "count": 2
+          "label_en": "mixed methods",
+          "label_zh": "mixed methods",
+          "count": 1
         },
         {
-          "label_en": "experiment",
-          "label_zh": "experiment",
+          "label_en": "survey",
+          "label_zh": "survey",
+          "count": 1
+        },
+        {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
           "count": 1
         }
       ]
@@ -91,72 +96,72 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 13,
-      "overview_en": "Across 13 papers, the most visible themes are The, And, automated content moderation. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 13 papers, the most visible themes are The, And, automated content moderation. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 15,
+      "overview_en": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "The",
         "And",
-        "automated content moderation",
-        "disinformation detection",
-        "AI self-awareness"
+        "fact-checking",
+        "The",
+        "Political",
+        "Violence"
       ],
       "hot_topics_zh": [
-        "The",
         "And",
-        "automated content moderation",
-        "disinformation detection",
-        "AI self-awareness"
+        "fact-checking",
+        "The",
+        "Political",
+        "Violence"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "And",
+          "label_zh": "And",
+          "count": 3
+        },
+        {
+          "label_en": "fact-checking",
+          "label_zh": "fact-checking",
+          "count": 2
+        },
         {
           "label_en": "The",
           "label_zh": "The",
           "count": 2
         },
         {
-          "label_en": "And",
-          "label_zh": "And",
-          "count": 2
-        },
-        {
-          "label_en": "automated content moderation",
-          "label_zh": "automated content moderation",
+          "label_en": "Political",
+          "label_zh": "Political",
           "count": 1
         },
         {
-          "label_en": "disinformation detection",
-          "label_zh": "disinformation detection",
+          "label_en": "Violence",
+          "label_zh": "Violence",
           "count": 1
         },
         {
-          "label_en": "AI self-awareness",
-          "label_zh": "AI self-awareness",
+          "label_en": "Against",
+          "label_zh": "Against",
           "count": 1
         },
         {
-          "label_en": "artificial general intelligence",
-          "label_zh": "artificial general intelligence",
+          "label_en": "Women",
+          "label_zh": "Women",
           "count": 1
         },
         {
-          "label_en": "superintelligence",
-          "label_zh": "superintelligence",
+          "label_en": "Democratic",
+          "label_zh": "Democratic",
           "count": 1
         },
         {
-          "label_en": "explainability",
-          "label_zh": "explainability",
+          "label_en": "sense of belonging",
+          "label_zh": "sense of belonging",
           "count": 1
         },
         {
-          "label_en": "transparency",
-          "label_zh": "transparency",
-          "count": 1
-        },
-        {
-          "label_en": "EU AI Act",
-          "label_zh": "EU AI Act",
+          "label_en": "role orientation",
+          "label_zh": "role orientation",
           "count": 1
         }
       ],
@@ -164,7 +169,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 6
+          "count": 7
         },
         {
           "label_en": "computational analysis",
@@ -182,6 +187,11 @@
           "count": 2
         },
         {
+          "label_en": "survey",
+          "label_zh": "survey",
+          "count": 1
+        },
+        {
           "label_en": "case study",
           "label_zh": "case study",
           "count": 1
@@ -197,9 +207,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 162,
-      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 164,
+      "overview_en": "Across 164 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 164 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -218,7 +228,7 @@
         {
           "label_en": "And",
           "label_zh": "And",
-          "count": 40
+          "count": 41
         },
         {
           "label_en": "The",
@@ -270,7 +280,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 71
+          "count": 72
         },
         {
           "label_en": "computational analysis",
@@ -283,14 +293,14 @@
           "count": 22
         },
         {
-          "label_en": "experiment",
-          "label_zh": "experiment",
+          "label_en": "survey",
+          "label_zh": "survey",
           "count": 20
         },
         {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 19
+          "label_en": "experiment",
+          "label_zh": "experiment",
+          "count": 20
         },
         {
           "label_en": "content analysis",
@@ -349,7 +359,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 44,
+      "paperCount": 45,
       "topic_bias_en": [
         "Politics",
         "Social media",
@@ -378,7 +388,7 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 59,
+      "paperCount": 60,
       "topic_bias_en": [
         "Journalism",
         "Work (physics)",
@@ -550,7 +560,7 @@
     {
       "label_en": "And",
       "label_zh": "And",
-      "count": 40
+      "count": 41
     },
     {
       "label_en": "The",
@@ -612,7 +622,7 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 71
+      "count": 72
     },
     {
       "label_en": "computational analysis",
@@ -625,14 +635,14 @@
       "count": 22
     },
     {
-      "label_en": "experiment",
-      "label_zh": "experiment",
+      "label_en": "survey",
+      "label_zh": "survey",
       "count": 20
     },
     {
-      "label_en": "survey",
-      "label_zh": "survey",
-      "count": 19
+      "label_en": "experiment",
+      "label_zh": "experiment",
+      "count": 20
     },
     {
       "label_en": "content analysis",
