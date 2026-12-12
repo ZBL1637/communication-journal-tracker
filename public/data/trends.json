@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:16:44.734Z",
+  "generatedAt": "2026-12-12T11:38:50.348Z",
   "snapshots": [
     {
       "key": "7d",
@@ -96,9 +96,9 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 15,
-      "overview_en": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 14,
+      "overview_en": "Across 14 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 14 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "fact-checking",
@@ -169,7 +169,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 7
+          "count": 6
         },
         {
           "label_en": "computational analysis",
@@ -207,9 +207,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 164,
-      "overview_en": "Across 164 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 164 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -238,17 +238,17 @@
         {
           "label_en": "Politics",
           "label_zh": "Politics",
-          "count": 25
+          "count": 24
         },
         {
           "label_en": "Journalism",
           "label_zh": "Journalism",
-          "count": 21
+          "count": 20
         },
         {
           "label_en": "Social media",
           "label_zh": "Social media",
-          "count": 19
+          "count": 18
         },
         {
           "label_en": "Political science",
@@ -268,7 +268,7 @@
         {
           "label_en": "Work (physics)",
           "label_zh": "Work (physics)",
-          "count": 10
+          "count": 9
         },
         {
           "label_en": "Public relations",
@@ -288,11 +288,6 @@
           "count": 27
         },
         {
-          "label_en": "interview",
-          "label_zh": "interview",
-          "count": 22
-        },
-        {
           "label_en": "survey",
           "label_zh": "survey",
           "count": 20
@@ -303,9 +298,14 @@
           "count": 20
         },
         {
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 20
+        },
+        {
           "label_en": "content analysis",
           "label_zh": "content analysis",
-          "count": 9
+          "count": 8
         },
         {
           "label_en": "review",
@@ -388,29 +388,29 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 60,
+      "paperCount": 57,
       "topic_bias_en": [
         "Journalism",
+        "News media",
         "Work (physics)",
-        "Social media",
-        "News media"
+        "Social media"
       ],
       "topic_bias_zh": [
         "Journalism",
+        "News media",
         "Work (physics)",
-        "Social media",
-        "News media"
+        "Social media"
       ],
       "method_bias_en": [
         "mixed methods",
-        "interview",
         "computational analysis",
+        "interview",
         "experiment"
       ],
       "method_bias_zh": [
         "mixed methods",
-        "interview",
         "computational analysis",
+        "interview",
         "experiment"
       ]
     },
@@ -570,17 +570,17 @@
     {
       "label_en": "Politics",
       "label_zh": "Politics",
-      "count": 25
+      "count": 24
     },
     {
       "label_en": "Journalism",
       "label_zh": "Journalism",
-      "count": 21
+      "count": 20
     },
     {
       "label_en": "Social media",
       "label_zh": "Social media",
-      "count": 19
+      "count": 18
     },
     {
       "label_en": "Political science",
@@ -600,7 +600,7 @@
     {
       "label_en": "Work (physics)",
       "label_zh": "Work (physics)",
-      "count": 10
+      "count": 9
     },
     {
       "label_en": "Public relations",
@@ -613,9 +613,9 @@
       "count": 8
     },
     {
-      "label_en": "Perception",
-      "label_zh": "Perception",
-      "count": 7
+      "label_en": "Presidential system",
+      "label_zh": "Presidential system",
+      "count": 6
     }
   ],
   "high_frequency_methods": [
@@ -630,11 +630,6 @@
       "count": 27
     },
     {
-      "label_en": "interview",
-      "label_zh": "interview",
-      "count": 22
-    },
-    {
       "label_en": "survey",
       "label_zh": "survey",
       "count": 20
@@ -645,9 +640,14 @@
       "count": 20
     },
     {
+      "label_en": "interview",
+      "label_zh": "interview",
+      "count": 20
+    },
+    {
       "label_en": "content analysis",
       "label_zh": "content analysis",
-      "count": 9
+      "count": 8
     },
     {
       "label_en": "review",
