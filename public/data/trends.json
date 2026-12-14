@@ -1,28 +1,63 @@
 {
-  "generatedAt": "2026-12-13T09:22:44.691Z",
+  "generatedAt": "2026-12-14T09:46:43.794Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 3,
-      "overview_en": "Across 3 papers, the most visible themes are Political, Violence, Against. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 3 papers, the most visible themes are Political, Violence, Against. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 4,
+      "overview_en": "Across 4 papers, the most visible themes are news organizations, platform companies, digital platforms. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 4 papers, the most visible themes are news organizations, platform companies, digital platforms. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "Political",
-        "Violence",
-        "Against",
-        "Women",
-        "And"
+        "news organizations",
+        "platform companies",
+        "digital platforms",
+        "media business models",
+        "negotiation"
       ],
       "hot_topics_zh": [
-        "Political",
-        "Violence",
-        "Against",
-        "Women",
-        "And"
+        "news organizations",
+        "platform companies",
+        "digital platforms",
+        "media business models",
+        "negotiation"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "news organizations",
+          "label_zh": "news organizations",
+          "count": 1
+        },
+        {
+          "label_en": "platform companies",
+          "label_zh": "platform companies",
+          "count": 1
+        },
+        {
+          "label_en": "digital platforms",
+          "label_zh": "digital platforms",
+          "count": 1
+        },
+        {
+          "label_en": "media business models",
+          "label_zh": "media business models",
+          "count": 1
+        },
+        {
+          "label_en": "negotiation",
+          "label_zh": "negotiation",
+          "count": 1
+        },
+        {
+          "label_en": "tipping points",
+          "label_zh": "tipping points",
+          "count": 1
+        },
+        {
+          "label_en": "disentanglement",
+          "label_zh": "disentanglement",
+          "count": 1
+        },
         {
           "label_en": "Political",
           "label_zh": "Political",
@@ -37,48 +72,13 @@
           "label_en": "Against",
           "label_zh": "Against",
           "count": 1
-        },
-        {
-          "label_en": "Women",
-          "label_zh": "Women",
-          "count": 1
-        },
-        {
-          "label_en": "And",
-          "label_zh": "And",
-          "count": 1
-        },
-        {
-          "label_en": "Democratic",
-          "label_zh": "Democratic",
-          "count": 1
-        },
-        {
-          "label_en": "sense of belonging",
-          "label_zh": "sense of belonging",
-          "count": 1
-        },
-        {
-          "label_en": "role orientation",
-          "label_zh": "role orientation",
-          "count": 1
-        },
-        {
-          "label_en": "perceived autonomy",
-          "label_zh": "perceived autonomy",
-          "count": 1
-        },
-        {
-          "label_en": "alternative media",
-          "label_zh": "alternative media",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 1
+          "count": 2
         },
         {
           "label_en": "survey",
@@ -96,22 +96,22 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 14,
-      "overview_en": "Across 14 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 14 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 15,
+      "overview_en": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "fact-checking",
         "The",
-        "Political",
-        "Violence"
+        "news organizations",
+        "platform companies"
       ],
       "hot_topics_zh": [
         "And",
         "fact-checking",
         "The",
-        "Political",
-        "Violence"
+        "news organizations",
+        "platform companies"
       ],
       "high_frequency_keywords": [
         {
@@ -130,38 +130,38 @@
           "count": 2
         },
         {
-          "label_en": "Political",
-          "label_zh": "Political",
+          "label_en": "news organizations",
+          "label_zh": "news organizations",
           "count": 1
         },
         {
-          "label_en": "Violence",
-          "label_zh": "Violence",
+          "label_en": "platform companies",
+          "label_zh": "platform companies",
           "count": 1
         },
         {
-          "label_en": "Against",
-          "label_zh": "Against",
+          "label_en": "digital platforms",
+          "label_zh": "digital platforms",
           "count": 1
         },
         {
-          "label_en": "Women",
-          "label_zh": "Women",
+          "label_en": "media business models",
+          "label_zh": "media business models",
           "count": 1
         },
         {
-          "label_en": "Democratic",
-          "label_zh": "Democratic",
+          "label_en": "negotiation",
+          "label_zh": "negotiation",
           "count": 1
         },
         {
-          "label_en": "sense of belonging",
-          "label_zh": "sense of belonging",
+          "label_en": "tipping points",
+          "label_zh": "tipping points",
           "count": 1
         },
         {
-          "label_en": "role orientation",
-          "label_zh": "role orientation",
+          "label_en": "disentanglement",
+          "label_zh": "disentanglement",
           "count": 1
         }
       ],
@@ -169,7 +169,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 6
+          "count": 7
         },
         {
           "label_en": "computational analysis",
@@ -280,7 +280,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 72
+          "count": 73
         },
         {
           "label_en": "computational analysis",
@@ -388,7 +388,7 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 57,
+      "paperCount": 58,
       "topic_bias_en": [
         "Journalism",
         "News media",
@@ -529,7 +529,7 @@
     {
       "journalName": "Review of Communication Research",
       "journalSlug": "review-of-communication-research",
-      "paperCount": 3,
+      "paperCount": 2,
       "topic_bias_en": [
         "Systematic Review",
         "Climate Change",
@@ -543,16 +543,10 @@
         "Media Research"
       ],
       "method_bias_en": [
-        "review",
-        "bioinformatics analysis",
-        "animal experiment",
-        "qPCR"
+        "review"
       ],
       "method_bias_zh": [
-        "review",
-        "生物信息学分析",
-        "动物实验",
-        "qPCR"
+        "review"
       ]
     }
   ],
@@ -622,7 +616,7 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 72
+      "count": 73
     },
     {
       "label_en": "computational analysis",
