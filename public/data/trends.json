@@ -1,76 +1,76 @@
 {
-  "generatedAt": "2026-12-14T09:46:43.794Z",
+  "generatedAt": "2026-12-15T15:52:24.388Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 4,
-      "overview_en": "Across 4 papers, the most visible themes are news organizations, platform companies, digital platforms. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 4 papers, the most visible themes are news organizations, platform companies, digital platforms. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 6,
+      "overview_en": "Across 6 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 6 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "news organizations",
-        "platform companies",
-        "digital platforms",
-        "media business models",
-        "negotiation"
+        "political information seeking",
+        "economic exclusion",
+        "Black women",
+        "political participation",
+        "low-income voters"
       ],
       "hot_topics_zh": [
-        "news organizations",
-        "platform companies",
-        "digital platforms",
-        "media business models",
-        "negotiation"
+        "political information seeking",
+        "economic exclusion",
+        "Black women",
+        "political participation",
+        "low-income voters"
       ],
       "high_frequency_keywords": [
         {
-          "label_en": "news organizations",
-          "label_zh": "news organizations",
+          "label_en": "political information seeking",
+          "label_zh": "political information seeking",
           "count": 1
         },
         {
-          "label_en": "platform companies",
-          "label_zh": "platform companies",
+          "label_en": "economic exclusion",
+          "label_zh": "economic exclusion",
           "count": 1
         },
         {
-          "label_en": "digital platforms",
-          "label_zh": "digital platforms",
+          "label_en": "Black women",
+          "label_zh": "Black women",
           "count": 1
         },
         {
-          "label_en": "media business models",
-          "label_zh": "media business models",
+          "label_en": "political participation",
+          "label_zh": "political participation",
           "count": 1
         },
         {
-          "label_en": "negotiation",
-          "label_zh": "negotiation",
+          "label_en": "low-income voters",
+          "label_zh": "low-income voters",
           "count": 1
         },
         {
-          "label_en": "tipping points",
-          "label_zh": "tipping points",
+          "label_en": "intersectionality",
+          "label_zh": "intersectionality",
           "count": 1
         },
         {
-          "label_en": "disentanglement",
-          "label_zh": "disentanglement",
+          "label_en": "structural barriers",
+          "label_zh": "structural barriers",
           "count": 1
         },
         {
-          "label_en": "Political",
-          "label_zh": "Political",
+          "label_en": "political information access",
+          "label_zh": "political information access",
           "count": 1
         },
         {
-          "label_en": "Violence",
-          "label_zh": "Violence",
+          "label_en": "2024 elections",
+          "label_zh": "2024 elections",
           "count": 1
         },
         {
-          "label_en": "Against",
-          "label_zh": "Against",
+          "label_en": "disenfranchisement",
+          "label_zh": "disenfranchisement",
           "count": 1
         }
       ],
@@ -83,6 +83,11 @@
         {
           "label_en": "survey",
           "label_zh": "survey",
+          "count": 2
+        },
+        {
+          "label_en": "interview",
+          "label_zh": "interview",
           "count": 1
         },
         {
@@ -96,22 +101,22 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 15,
-      "overview_en": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 15 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 17,
+      "overview_en": "Across 17 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 17 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "fact-checking",
         "The",
-        "news organizations",
-        "platform companies"
+        "political information seeking",
+        "economic exclusion"
       ],
       "hot_topics_zh": [
         "And",
         "fact-checking",
         "The",
-        "news organizations",
-        "platform companies"
+        "political information seeking",
+        "economic exclusion"
       ],
       "high_frequency_keywords": [
         {
@@ -130,38 +135,38 @@
           "count": 2
         },
         {
-          "label_en": "news organizations",
-          "label_zh": "news organizations",
+          "label_en": "political information seeking",
+          "label_zh": "political information seeking",
           "count": 1
         },
         {
-          "label_en": "platform companies",
-          "label_zh": "platform companies",
+          "label_en": "economic exclusion",
+          "label_zh": "economic exclusion",
           "count": 1
         },
         {
-          "label_en": "digital platforms",
-          "label_zh": "digital platforms",
+          "label_en": "Black women",
+          "label_zh": "Black women",
           "count": 1
         },
         {
-          "label_en": "media business models",
-          "label_zh": "media business models",
+          "label_en": "political participation",
+          "label_zh": "political participation",
           "count": 1
         },
         {
-          "label_en": "negotiation",
-          "label_zh": "negotiation",
+          "label_en": "low-income voters",
+          "label_zh": "low-income voters",
           "count": 1
         },
         {
-          "label_en": "tipping points",
-          "label_zh": "tipping points",
+          "label_en": "intersectionality",
+          "label_zh": "intersectionality",
           "count": 1
         },
         {
-          "label_en": "disentanglement",
-          "label_zh": "disentanglement",
+          "label_en": "structural barriers",
+          "label_zh": "structural barriers",
           "count": 1
         }
       ],
@@ -179,17 +184,17 @@
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 3
+          "count": 4
+        },
+        {
+          "label_en": "survey",
+          "label_zh": "survey",
+          "count": 2
         },
         {
           "label_en": "experiment",
           "label_zh": "experiment",
           "count": 2
-        },
-        {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 1
         },
         {
           "label_en": "case study",
@@ -207,9 +212,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 161,
-      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 162,
+      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -288,28 +293,28 @@
           "count": 27
         },
         {
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 21
+        },
+        {
           "label_en": "survey",
           "label_zh": "survey",
-          "count": 20
+          "count": 21
         },
         {
           "label_en": "experiment",
           "label_zh": "experiment",
-          "count": 20
-        },
-        {
-          "label_en": "interview",
-          "label_zh": "interview",
-          "count": 20
-        },
-        {
-          "label_en": "content analysis",
-          "label_zh": "content analysis",
-          "count": 8
+          "count": 19
         },
         {
           "label_en": "review",
           "label_zh": "review",
+          "count": 7
+        },
+        {
+          "label_en": "content analysis",
+          "label_zh": "content analysis",
           "count": 7
         },
         {
@@ -364,31 +369,31 @@
         "Politics",
         "Social media",
         "Political science",
-        "Public opinion"
+        "Political communication"
       ],
       "topic_bias_zh": [
         "Politics",
         "Social media",
         "Political science",
-        "Public opinion"
+        "Political communication"
       ],
       "method_bias_en": [
         "mixed methods",
-        "experiment",
         "survey",
+        "experiment",
         "computational analysis"
       ],
       "method_bias_zh": [
         "mixed methods",
-        "experiment",
         "survey",
+        "experiment",
         "computational analysis"
       ]
     },
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 58,
+      "paperCount": 59,
       "topic_bias_en": [
         "Journalism",
         "News media",
@@ -405,13 +410,13 @@
         "mixed methods",
         "computational analysis",
         "interview",
-        "experiment"
+        "survey"
       ],
       "method_bias_zh": [
         "mixed methods",
         "computational analysis",
         "interview",
-        "experiment"
+        "survey"
       ]
     },
     {
@@ -624,28 +629,28 @@
       "count": 27
     },
     {
+      "label_en": "interview",
+      "label_zh": "interview",
+      "count": 21
+    },
+    {
       "label_en": "survey",
       "label_zh": "survey",
-      "count": 20
+      "count": 21
     },
     {
       "label_en": "experiment",
       "label_zh": "experiment",
-      "count": 20
-    },
-    {
-      "label_en": "interview",
-      "label_zh": "interview",
-      "count": 20
-    },
-    {
-      "label_en": "content analysis",
-      "label_zh": "content analysis",
-      "count": 8
+      "count": 19
     },
     {
       "label_en": "review",
       "label_zh": "review",
+      "count": 7
+    },
+    {
+      "label_en": "content analysis",
+      "label_zh": "content analysis",
       "count": 7
     },
     {

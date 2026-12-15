@@ -1,0 +1,79 @@
+{
+  "id": "digital-journalism-d566d5ca76bf",
+  "doi": "10.1080/21670811.2026.2765349",
+  "url": "https://doi.org/10.1080/21670811.2026.2765349",
+  "journalName": "Digital Journalism",
+  "journalSlug": "digital-journalism",
+  "issn": "2167-0811",
+  "publishedAt": "2026-12-13T03:01:05.000Z",
+  "authors": [
+    "Lei Guo",
+    "Xueqing Li",
+    "Austin Ulmer",
+    "Penjani Banda",
+    "Nebraska Omaha",
+    "Omaha",
+    "NE",
+    "USAb",
+    "Shanghai Jiao Tong",
+    "Shanghai",
+    "China"
+  ],
+  "source": "rss+openalex",
+  "fetchedAt": "2026-12-15T15:52:19.374Z",
+  "language": "en",
+  "raw_title": "The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters",
+  "raw_abstract": "Drawing on Hochschild and Grandey’s emotional labor frameworks, this study explores the relationships among emotional experiences, emotional labor strategies, and PTSD symptoms among front-line journalists in mainland China. A survey of 276 Chinese reporters revealed distinct roles for positive and negative affectivity in relation to emotional labor and PTSD symptoms. Specifically, negative affectivity was positively associated with surface acting and PTSD symptoms. Positive affectivity comprised two dimensions: joviality and self-assurance. Joviality was positively associated with greater use of both surface acting and deep acting. Among male journalists, higher self-assurance was associated with greater use of surface acting, which in turn was related to higher PTSD symptoms. Among more highly educated journalists, the positive associations of joviality and self-assurance with deep acting and natural expression were weaker than among less educated journalists. These findings emphasize the complexity of emotional experiences, emotional labor and their psychological outcomes, underscoring the need for more differentiated approaches to support journalists’ mental health.",
+  "raw_keywords": [
+    "emotional labor",
+    "post-traumatic stress disorder",
+    "surface acting",
+    "deep acting",
+    "positive affectivity",
+    "negative affectivity",
+    "self-confidence",
+    "gender differences",
+    "educational attainment",
+    "China"
+  ],
+  "title_en": "The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters",
+  "title_zh": "The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters",
+  "abstract_en": "Drawing on Hochschild and Grandey’s emotional labor frameworks, this study explores the relationships among emotional experiences, emotional labor strategies, and PTSD symptoms among front-line journalists in mainland China. A survey of 276 Chinese reporters revealed distinct roles for positive and negative affectivity in relation to emotional labor and PTSD symptoms. Specifically, negative affectivity was positively associated with surface acting and PTSD symptoms. Positive affectivity comprised two dimensions: joviality and self-assurance. Joviality was positively associated with greater use of both surface acting and deep acting. Among male journalists, higher self-assurance was associated with greater use of surface acting, which in turn was related to higher PTSD symptoms. Among more highly educated journalists, the positive associations of joviality and self-assurance with deep acting and natural expression were weaker than among less educated journalists. These findings emphasize the complexity of emotional experiences, emotional labor and their psychological outcomes, underscoring the need for more differentiated approaches to support journalists’ mental health.",
+  "abstract_zh": "Drawing on Hochschild and Grandey’s emotional labor frameworks, this study explores the relationships among emotional experiences, emotional labor strategies, and PTSD symptoms among front-line journalists in mainland China. A survey of 276 Chinese reporters revealed distinct roles for positive and negative affectivity in relation to emotional labor and PTSD symptoms. Specifically, negative affectivity was positively associated with surface acting and PTSD symptoms. Positive affectivity comprised two dimensions: joviality and self-assurance. Joviality was positively associated with greater use of both surface acting and deep acting. Among male journalists, higher self-assurance was associated with greater use of surface acting, which in turn was related to higher PTSD symptoms. Among more highly educated journalists, the positive associations of joviality and self-assurance with deep acting and natural expression were weaker than among less educated journalists. These findings emphasize the complexity of emotional experiences, emotional labor and their psychological outcomes, underscoring the need for more differentiated approaches to support journalists’ mental health.",
+  "keywords_en": [
+    "emotional labor",
+    "post-traumatic stress disorder",
+    "surface acting",
+    "deep acting",
+    "positive affectivity",
+    "negative affectivity",
+    "self-confidence",
+    "gender differences",
+    "educational attainment",
+    "China"
+  ],
+  "keywords_zh": [
+    "emotional labor",
+    "post-traumatic stress disorder",
+    "surface acting",
+    "deep acting",
+    "positive affectivity",
+    "negative affectivity",
+    "self-confidence",
+    "gender differences",
+    "educational attainment",
+    "China"
+  ],
+  "inferred_keywords_en": [],
+  "inferred_keywords_zh": [],
+  "plain_summary_en": "This paper studies The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is emotional labor, post-traumatic stress disorder, surface acting, deep acting. The abstract suggests a survey approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "plain_summary_zh": "This paper studies The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is emotional labor, post-traumatic stress disorder, surface acting, deep acting. The abstract suggests a survey approach, which makes the work useful for understanding how communication changes in everyday life.",
+  "research_direction_en": "The paper points to an active research direction around emotional labor, post-traumatic stress disorder, surface acting, deep acting, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "research_direction_zh": "The paper points to an active research direction around emotional labor, post-traumatic stress disorder, surface acting, deep acting, especially how institutions, platforms, and audiences shape communication outcomes.",
+  "method_tags_zh": [
+    "survey"
+  ],
+  "method_tags_en": [
+    "survey"
+  ]
+}
