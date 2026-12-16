@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T15:52:24.388Z",
+  "generatedAt": "2026-12-16T09:40:12.403Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 6,
-      "overview_en": "Across 6 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 6 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 5,
+      "overview_en": "Across 5 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 5 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
         "political information seeking",
         "economic exclusion",
@@ -88,11 +88,6 @@
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 1
-        },
-        {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
           "count": 1
         }
       ]
