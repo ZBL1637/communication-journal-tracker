@@ -1,28 +1,68 @@
 {
-  "generatedAt": "2026-12-16T09:40:12.403Z",
+  "generatedAt": "2026-12-17T01:59:31.085Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 5,
-      "overview_en": "Across 5 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 5 papers, the most visible themes are political information seeking, economic exclusion, Black women. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 6,
+      "overview_en": "Across 6 papers, the most visible themes are personalization, electoral support, perceived competence. Researchers most often rely on survey, mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 6 papers, the most visible themes are personalization, electoral support, perceived competence. Researchers most often rely on survey, mixed methods to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "political information seeking",
-        "economic exclusion",
-        "Black women",
-        "political participation",
-        "low-income voters"
+        "personalization",
+        "electoral support",
+        "perceived competence",
+        "political backlash",
+        "Facebook posts"
       ],
       "hot_topics_zh": [
-        "political information seeking",
-        "economic exclusion",
-        "Black women",
-        "political participation",
-        "low-income voters"
+        "personalization",
+        "electoral support",
+        "perceived competence",
+        "political backlash",
+        "Facebook posts"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "personalization",
+          "label_zh": "personalization",
+          "count": 1
+        },
+        {
+          "label_en": "electoral support",
+          "label_zh": "electoral support",
+          "count": 1
+        },
+        {
+          "label_en": "perceived competence",
+          "label_zh": "perceived competence",
+          "count": 1
+        },
+        {
+          "label_en": "political backlash",
+          "label_zh": "political backlash",
+          "count": 1
+        },
+        {
+          "label_en": "Facebook posts",
+          "label_zh": "Facebook posts",
+          "count": 1
+        },
+        {
+          "label_en": "MPS",
+          "label_zh": "MPS",
+          "count": 1
+        },
+        {
+          "label_en": "social media",
+          "label_zh": "social media",
+          "count": 1
+        },
+        {
+          "label_en": "voting intention",
+          "label_zh": "voting intention",
+          "count": 1
+        },
         {
           "label_en": "political information seeking",
           "label_zh": "political information seeking",
@@ -32,58 +72,23 @@
           "label_en": "economic exclusion",
           "label_zh": "economic exclusion",
           "count": 1
-        },
-        {
-          "label_en": "Black women",
-          "label_zh": "Black women",
-          "count": 1
-        },
-        {
-          "label_en": "political participation",
-          "label_zh": "political participation",
-          "count": 1
-        },
-        {
-          "label_en": "low-income voters",
-          "label_zh": "low-income voters",
-          "count": 1
-        },
-        {
-          "label_en": "intersectionality",
-          "label_zh": "intersectionality",
-          "count": 1
-        },
-        {
-          "label_en": "structural barriers",
-          "label_zh": "structural barriers",
-          "count": 1
-        },
-        {
-          "label_en": "political information access",
-          "label_zh": "political information access",
-          "count": 1
-        },
-        {
-          "label_en": "2024 elections",
-          "label_zh": "2024 elections",
-          "count": 1
-        },
-        {
-          "label_en": "disenfranchisement",
-          "label_zh": "disenfranchisement",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
+        {
+          "label_en": "survey",
+          "label_zh": "survey",
+          "count": 3
+        },
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
           "count": 2
         },
         {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 2
+          "label_en": "experiment",
+          "label_zh": "experiment",
+          "count": 1
         },
         {
           "label_en": "interview",
@@ -96,22 +101,22 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 17,
-      "overview_en": "Across 17 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 17 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 18,
+      "overview_en": "Across 18 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 18 papers, the most visible themes are And, fact-checking, The. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "fact-checking",
         "The",
-        "political information seeking",
-        "economic exclusion"
+        "personalization",
+        "electoral support"
       ],
       "hot_topics_zh": [
         "And",
         "fact-checking",
         "The",
-        "political information seeking",
-        "economic exclusion"
+        "personalization",
+        "electoral support"
       ],
       "high_frequency_keywords": [
         {
@@ -130,38 +135,38 @@
           "count": 2
         },
         {
-          "label_en": "political information seeking",
-          "label_zh": "political information seeking",
+          "label_en": "personalization",
+          "label_zh": "personalization",
           "count": 1
         },
         {
-          "label_en": "economic exclusion",
-          "label_zh": "economic exclusion",
+          "label_en": "electoral support",
+          "label_zh": "electoral support",
           "count": 1
         },
         {
-          "label_en": "Black women",
-          "label_zh": "Black women",
+          "label_en": "perceived competence",
+          "label_zh": "perceived competence",
           "count": 1
         },
         {
-          "label_en": "political participation",
-          "label_zh": "political participation",
+          "label_en": "political backlash",
+          "label_zh": "political backlash",
           "count": 1
         },
         {
-          "label_en": "low-income voters",
-          "label_zh": "low-income voters",
+          "label_en": "Facebook posts",
+          "label_zh": "Facebook posts",
           "count": 1
         },
         {
-          "label_en": "intersectionality",
-          "label_zh": "intersectionality",
+          "label_en": "MPS",
+          "label_zh": "MPS",
           "count": 1
         },
         {
-          "label_en": "structural barriers",
-          "label_zh": "structural barriers",
+          "label_en": "social media",
+          "label_zh": "social media",
           "count": 1
         }
       ],
@@ -184,12 +189,12 @@
         {
           "label_en": "survey",
           "label_zh": "survey",
-          "count": 2
+          "count": 3
         },
         {
           "label_en": "experiment",
           "label_zh": "experiment",
-          "count": 2
+          "count": 3
         },
         {
           "label_en": "case study",
@@ -207,22 +212,22 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 162,
-      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 163,
+      "overview_en": "Across 163 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 163 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
         "Politics",
         "Journalism",
-        "Social media"
+        "social media"
       ],
       "hot_topics_zh": [
         "And",
         "The",
         "Politics",
         "Journalism",
-        "Social media"
+        "social media"
       ],
       "high_frequency_keywords": [
         {
@@ -246,9 +251,9 @@
           "count": 20
         },
         {
-          "label_en": "Social media",
-          "label_zh": "Social media",
-          "count": 18
+          "label_en": "social media",
+          "label_zh": "social media",
+          "count": 19
         },
         {
           "label_en": "Political science",
@@ -288,19 +293,19 @@
           "count": 27
         },
         {
+          "label_en": "survey",
+          "label_zh": "survey",
+          "count": 22
+        },
+        {
           "label_en": "interview",
           "label_zh": "interview",
           "count": 21
         },
         {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 21
-        },
-        {
           "label_en": "experiment",
           "label_zh": "experiment",
-          "count": 19
+          "count": 20
         },
         {
           "label_en": "review",
@@ -359,16 +364,16 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 45,
+      "paperCount": 46,
       "topic_bias_en": [
         "Politics",
-        "Social media",
+        "social media",
         "Political science",
         "Political communication"
       ],
       "topic_bias_zh": [
         "Politics",
-        "Social media",
+        "social media",
         "Political science",
         "Political communication"
       ],
@@ -572,9 +577,9 @@
       "count": 20
     },
     {
-      "label_en": "Social media",
-      "label_zh": "Social media",
-      "count": 18
+      "label_en": "social media",
+      "label_zh": "social media",
+      "count": 19
     },
     {
       "label_en": "Political science",
@@ -624,19 +629,19 @@
       "count": 27
     },
     {
+      "label_en": "survey",
+      "label_zh": "survey",
+      "count": 22
+    },
+    {
       "label_en": "interview",
       "label_zh": "interview",
       "count": 21
     },
     {
-      "label_en": "survey",
-      "label_zh": "survey",
-      "count": 21
-    },
-    {
       "label_en": "experiment",
       "label_zh": "experiment",
-      "count": 19
+      "count": 20
     },
     {
       "label_en": "review",
