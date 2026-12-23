@@ -1,81 +1,17 @@
 {
-  "generatedAt": "2026-12-22T02:57:57.120Z",
+  "generatedAt": "2026-12-23T01:53:47.530Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 1,
-      "overview_en": "Across 1 papers, the most visible themes are personalization, electoral support, perceived competence. Researchers most often rely on survey, experiment to explain what these changes mean for communication.",
-      "overview_zh": "Across 1 papers, the most visible themes are personalization, electoral support, perceived competence. Researchers most often rely on survey, experiment to explain what these changes mean for communication.",
-      "hot_topics_en": [
-        "personalization",
-        "electoral support",
-        "perceived competence",
-        "political backlash",
-        "Facebook posts"
-      ],
-      "hot_topics_zh": [
-        "personalization",
-        "electoral support",
-        "perceived competence",
-        "political backlash",
-        "Facebook posts"
-      ],
-      "high_frequency_keywords": [
-        {
-          "label_en": "personalization",
-          "label_zh": "personalization",
-          "count": 1
-        },
-        {
-          "label_en": "electoral support",
-          "label_zh": "electoral support",
-          "count": 1
-        },
-        {
-          "label_en": "perceived competence",
-          "label_zh": "perceived competence",
-          "count": 1
-        },
-        {
-          "label_en": "political backlash",
-          "label_zh": "political backlash",
-          "count": 1
-        },
-        {
-          "label_en": "Facebook posts",
-          "label_zh": "Facebook posts",
-          "count": 1
-        },
-        {
-          "label_en": "MPS",
-          "label_zh": "MPS",
-          "count": 1
-        },
-        {
-          "label_en": "social media",
-          "label_zh": "social media",
-          "count": 1
-        },
-        {
-          "label_en": "voting intention",
-          "label_zh": "voting intention",
-          "count": 1
-        }
-      ],
-      "high_frequency_methods": [
-        {
-          "label_en": "survey",
-          "label_zh": "survey",
-          "count": 1
-        },
-        {
-          "label_en": "experiment",
-          "label_zh": "experiment",
-          "count": 1
-        }
-      ]
+      "paperCount": 0,
+      "overview_en": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 0 papers, the most visible themes are platforms, news, and public attention. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "hot_topics_en": [],
+      "hot_topics_zh": [],
+      "high_frequency_keywords": [],
+      "high_frequency_methods": []
     },
     {
       "key": "30d",
@@ -192,9 +128,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 162,
-      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -223,7 +159,7 @@
         {
           "label_en": "Politics",
           "label_zh": "Politics",
-          "count": 24
+          "count": 23
         },
         {
           "label_en": "Journalism",
@@ -275,7 +211,7 @@
         {
           "label_en": "survey",
           "label_zh": "survey",
-          "count": 22
+          "count": 21
         },
         {
           "label_en": "interview",
@@ -344,7 +280,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 46,
+      "paperCount": 45,
       "topic_bias_en": [
         "Politics",
         "social media",
@@ -359,14 +295,14 @@
       ],
       "method_bias_en": [
         "mixed methods",
-        "survey",
         "experiment",
+        "survey",
         "computational analysis"
       ],
       "method_bias_zh": [
         "mixed methods",
-        "survey",
         "experiment",
+        "survey",
         "computational analysis"
       ]
     },
@@ -549,7 +485,7 @@
     {
       "label_en": "Politics",
       "label_zh": "Politics",
-      "count": 24
+      "count": 23
     },
     {
       "label_en": "Journalism",
@@ -611,7 +547,7 @@
     {
       "label_en": "survey",
       "label_zh": "survey",
-      "count": 22
+      "count": 21
     },
     {
       "label_en": "interview",
