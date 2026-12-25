@@ -1,28 +1,58 @@
 {
-  "generatedAt": "2026-12-24T02:06:13.683Z",
+  "generatedAt": "2026-12-25T02:00:47.059Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
-      "paperCount": 1,
-      "overview_en": "Across 1 papers, the most visible themes are Cooling, Visibility, Risk. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 1 papers, the most visible themes are Cooling, Visibility, Risk. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "paperCount": 2,
+      "overview_en": "Across 2 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 2 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "Cooling",
-        "Visibility",
-        "Risk",
-        "Management",
-        "Through"
+        "Living",
+        "Your",
+        "Reputation",
+        "What",
+        "Voters"
       ],
       "hot_topics_zh": [
-        "Cooling",
-        "Visibility",
-        "Risk",
-        "Management",
-        "Through"
+        "Living",
+        "Your",
+        "Reputation",
+        "What",
+        "Voters"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "Living",
+          "label_zh": "Living",
+          "count": 1
+        },
+        {
+          "label_en": "Your",
+          "label_zh": "Your",
+          "count": 1
+        },
+        {
+          "label_en": "Reputation",
+          "label_zh": "Reputation",
+          "count": 1
+        },
+        {
+          "label_en": "What",
+          "label_zh": "What",
+          "count": 1
+        },
+        {
+          "label_en": "Voters",
+          "label_zh": "Voters",
+          "count": 1
+        },
+        {
+          "label_en": "Expect",
+          "label_zh": "Expect",
+          "count": 1
+        },
         {
           "label_en": "Cooling",
           "label_zh": "Cooling",
@@ -42,23 +72,13 @@
           "label_en": "Management",
           "label_zh": "Management",
           "count": 1
-        },
-        {
-          "label_en": "Through",
-          "label_zh": "Through",
-          "count": 1
-        },
-        {
-          "label_en": "Visualization",
-          "label_zh": "Visualization",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -66,22 +86,22 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 13,
-      "overview_en": "Across 13 papers, the most visible themes are fact-checking, Cooling, Visibility. Researchers most often rely on computational analysis, interview to explain what these changes mean for communication.",
-      "overview_zh": "Across 13 papers, the most visible themes are fact-checking, Cooling, Visibility. Researchers most often rely on computational analysis, interview to explain what these changes mean for communication.",
+      "paperCount": 14,
+      "overview_en": "Across 14 papers, the most visible themes are fact-checking, Living, Your. Researchers most often rely on computational analysis, mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 14 papers, the most visible themes are fact-checking, Living, Your. Researchers most often rely on computational analysis, mixed methods to explain what these changes mean for communication.",
       "hot_topics_en": [
         "fact-checking",
-        "Cooling",
-        "Visibility",
-        "Risk",
-        "Management"
+        "Living",
+        "Your",
+        "Reputation",
+        "What"
       ],
       "hot_topics_zh": [
         "fact-checking",
-        "Cooling",
-        "Visibility",
-        "Risk",
-        "Management"
+        "Living",
+        "Your",
+        "Reputation",
+        "What"
       ],
       "high_frequency_keywords": [
         {
@@ -90,6 +110,36 @@
           "count": 2
         },
         {
+          "label_en": "Living",
+          "label_zh": "Living",
+          "count": 1
+        },
+        {
+          "label_en": "Your",
+          "label_zh": "Your",
+          "count": 1
+        },
+        {
+          "label_en": "Reputation",
+          "label_zh": "Reputation",
+          "count": 1
+        },
+        {
+          "label_en": "What",
+          "label_zh": "What",
+          "count": 1
+        },
+        {
+          "label_en": "Voters",
+          "label_zh": "Voters",
+          "count": 1
+        },
+        {
+          "label_en": "Expect",
+          "label_zh": "Expect",
+          "count": 1
+        },
+        {
           "label_en": "Cooling",
           "label_zh": "Cooling",
           "count": 1
@@ -102,36 +152,6 @@
         {
           "label_en": "Risk",
           "label_zh": "Risk",
-          "count": 1
-        },
-        {
-          "label_en": "Management",
-          "label_zh": "Management",
-          "count": 1
-        },
-        {
-          "label_en": "Through",
-          "label_zh": "Through",
-          "count": 1
-        },
-        {
-          "label_en": "Visualization",
-          "label_zh": "Visualization",
-          "count": 1
-        },
-        {
-          "label_en": "personalization",
-          "label_zh": "personalization",
-          "count": 1
-        },
-        {
-          "label_en": "electoral support",
-          "label_zh": "electoral support",
-          "count": 1
-        },
-        {
-          "label_en": "perceived competence",
-          "label_zh": "perceived competence",
           "count": 1
         }
       ],
@@ -142,14 +162,14 @@
           "count": 5
         },
         {
-          "label_en": "interview",
-          "label_zh": "interview",
+          "label_en": "mixed methods",
+          "label_zh": "mixed methods",
           "count": 4
         },
         {
-          "label_en": "mixed methods",
-          "label_zh": "mixed methods",
-          "count": 3
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 4
         },
         {
           "label_en": "survey",
@@ -172,9 +192,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 161,
-      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 162,
+      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -245,7 +265,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 74
+          "count": 75
         },
         {
           "label_en": "computational analysis",
@@ -324,7 +344,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 45,
+      "paperCount": 46,
       "topic_bias_en": [
         "Politics",
         "social media",
@@ -581,7 +601,7 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 74
+      "count": 75
     },
     {
       "label_en": "computational analysis",
