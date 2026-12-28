@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:07:25.026Z",
+  "generatedAt": "2026-12-28T01:51:38.601Z",
   "snapshots": [
     {
       "key": "7d",
@@ -86,29 +86,24 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 14,
-      "overview_en": "Across 14 papers, the most visible themes are fact-checking, Living, Your. Researchers most often rely on computational analysis, mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 14 papers, the most visible themes are fact-checking, Living, Your. Researchers most often rely on computational analysis, mixed methods to explain what these changes mean for communication.",
+      "paperCount": 12,
+      "overview_en": "Across 12 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 12 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "fact-checking",
         "Living",
         "Your",
         "Reputation",
-        "What"
+        "What",
+        "Voters"
       ],
       "hot_topics_zh": [
-        "fact-checking",
         "Living",
         "Your",
         "Reputation",
-        "What"
+        "What",
+        "Voters"
       ],
       "high_frequency_keywords": [
-        {
-          "label_en": "fact-checking",
-          "label_zh": "fact-checking",
-          "count": 2
-        },
         {
           "label_en": "Living",
           "label_zh": "Living",
@@ -153,22 +148,17 @@
           "label_en": "Risk",
           "label_zh": "Risk",
           "count": 1
+        },
+        {
+          "label_en": "Management",
+          "label_zh": "Management",
+          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
-          "count": 5
-        },
-        {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 4
-        },
-        {
-          "label_en": "interview",
-          "label_zh": "interview",
           "count": 4
         },
         {
@@ -182,9 +172,14 @@
           "count": 3
         },
         {
-          "label_en": "case study",
-          "label_zh": "case study",
-          "count": 1
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
+          "count": 3
+        },
+        {
+          "label_en": "interview",
+          "label_zh": "interview",
+          "count": 2
         }
       ]
     },
@@ -192,9 +187,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 162,
-      "overview_en": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 162 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "paperCount": 161,
+      "overview_en": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_zh": "Across 161 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -270,7 +265,7 @@
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 27
+          "count": 26
         },
         {
           "label_en": "survey",
@@ -344,7 +339,7 @@
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 46,
+      "paperCount": 45,
       "topic_bias_en": [
         "Politics",
         "social media",
@@ -589,7 +584,7 @@
     {
       "label_en": "Democracy",
       "label_zh": "Democracy",
-      "count": 8
+      "count": 7
     },
     {
       "label_en": "Presidential system",
@@ -606,7 +601,7 @@
     {
       "label_en": "computational analysis",
       "label_zh": "computational analysis",
-      "count": 27
+      "count": 26
     },
     {
       "label_en": "survey",
