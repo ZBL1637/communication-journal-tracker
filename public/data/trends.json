@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:04:58.765Z",
+  "generatedAt": "2026-12-30T02:21:08.914Z",
   "snapshots": [
     {
       "key": "7d",
@@ -86,9 +86,9 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 12,
-      "overview_en": "Across 12 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 12 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 11,
+      "overview_en": "Across 11 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 11 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
         "Living",
         "Your",
@@ -179,7 +179,7 @@
         {
           "label_en": "interview",
           "label_zh": "interview",
-          "count": 2
+          "count": 1
         }
       ]
     },
