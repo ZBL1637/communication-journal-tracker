@@ -1,5 +1,59 @@
 [
   {
+    "id": "political-communication-2700161ba0a0",
+    "doi": "10.1080/10584609.2026.2784763",
+    "url": "https://doi.org/10.1080/10584609.2026.2784763",
+    "journalName": "POLITICAL COMMUNICATION",
+    "journalSlug": "political-communication",
+    "issn": "1058-4609",
+    "publishedAt": "2026-12-29T09:52:16.000Z",
+    "authors": [
+      "Kara S. Fort",
+      "Robert M. Bond",
+      "Erik C. Nisbet",
+      "R. Garrett",
+      "R. Kelly Garrett",
+      "Kara S. Fort Robert M. Bond Erik C. Nisbet R. Kelly Garrett",
+      "The Ohio State",
+      "Columbus",
+      "OH",
+      "USAb",
+      "Northwestern",
+      "Evanston",
+      "IL"
+    ],
+    "title_en": "How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs",
+    "title_zh": "How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs",
+    "keywords_en": [
+      "misinformation",
+      "ideology",
+      "information environment",
+      "epistemological beliefs",
+      "American public opinion"
+    ],
+    "keywords_zh": [
+      "misinformation",
+      "ideology",
+      "information environment",
+      "epistemological beliefs",
+      "American public opinion"
+    ],
+    "inferred_keywords_en": [],
+    "inferred_keywords_zh": [],
+    "plain_summary_zh": "This paper studies How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is misinformation, ideology, information environment, epistemological beliefs. The abstract suggests a mixed methods approach, which makes the work useful for understanding how communication changes in everyday life.",
+    "plain_summary_en": "This paper studies How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs. In plain terms, it asks what is happening, why it matters for public communication, and what evidence the authors use. The likely focus is misinformation, ideology, information environment, epistemological beliefs. The abstract suggests a mixed methods approach, which makes the work useful for understanding how communication changes in everyday life.",
+    "research_direction_zh": "The paper points to an active research direction around misinformation, ideology, information environment, epistemological beliefs, especially how institutions, platforms, and audiences shape communication outcomes.",
+    "research_direction_en": "The paper points to an active research direction around misinformation, ideology, information environment, epistemological beliefs, especially how institutions, platforms, and audiences shape communication outcomes.",
+    "method_tags_zh": [
+      "mixed methods"
+    ],
+    "method_tags_en": [
+      "mixed methods"
+    ],
+    "source": "rss+openalex",
+    "fetchedAt": "2026-12-31T02:04:00.151Z"
+  },
+  {
     "id": "political-communication-3bac85b7404e",
     "doi": "10.1080/10584609.2026.2778477",
     "url": "https://doi.org/10.1080/10584609.2026.2778477",

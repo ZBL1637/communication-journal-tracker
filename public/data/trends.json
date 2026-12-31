@@ -1,28 +1,53 @@
 {
-  "generatedAt": "2026-12-30T02:21:08.914Z",
+  "generatedAt": "2026-12-31T02:04:07.497Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
       "paperCount": 2,
-      "overview_en": "Across 2 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 2 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_en": "Across 2 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 2 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "Living",
-        "Your",
-        "Reputation",
-        "What",
-        "Voters"
+        "misinformation",
+        "ideology",
+        "information environment",
+        "epistemological beliefs",
+        "American public opinion"
       ],
       "hot_topics_zh": [
-        "Living",
-        "Your",
-        "Reputation",
-        "What",
-        "Voters"
+        "misinformation",
+        "ideology",
+        "information environment",
+        "epistemological beliefs",
+        "American public opinion"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "misinformation",
+          "label_zh": "misinformation",
+          "count": 1
+        },
+        {
+          "label_en": "ideology",
+          "label_zh": "ideology",
+          "count": 1
+        },
+        {
+          "label_en": "information environment",
+          "label_zh": "information environment",
+          "count": 1
+        },
+        {
+          "label_en": "epistemological beliefs",
+          "label_zh": "epistemological beliefs",
+          "count": 1
+        },
+        {
+          "label_en": "American public opinion",
+          "label_zh": "American public opinion",
+          "count": 1
+        },
         {
           "label_en": "Living",
           "label_zh": "Living",
@@ -46,31 +71,6 @@
         {
           "label_en": "Voters",
           "label_zh": "Voters",
-          "count": 1
-        },
-        {
-          "label_en": "Expect",
-          "label_zh": "Expect",
-          "count": 1
-        },
-        {
-          "label_en": "Cooling",
-          "label_zh": "Cooling",
-          "count": 1
-        },
-        {
-          "label_en": "Visibility",
-          "label_zh": "Visibility",
-          "count": 1
-        },
-        {
-          "label_en": "Risk",
-          "label_zh": "Risk",
-          "count": 1
-        },
-        {
-          "label_en": "Management",
-          "label_zh": "Management",
           "count": 1
         }
       ],
@@ -86,24 +86,49 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 11,
-      "overview_en": "Across 11 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 11 papers, the most visible themes are Living, Your, Reputation. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 12,
+      "overview_en": "Across 12 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 12 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "Living",
-        "Your",
-        "Reputation",
-        "What",
-        "Voters"
+        "misinformation",
+        "ideology",
+        "information environment",
+        "epistemological beliefs",
+        "American public opinion"
       ],
       "hot_topics_zh": [
-        "Living",
-        "Your",
-        "Reputation",
-        "What",
-        "Voters"
+        "misinformation",
+        "ideology",
+        "information environment",
+        "epistemological beliefs",
+        "American public opinion"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "misinformation",
+          "label_zh": "misinformation",
+          "count": 1
+        },
+        {
+          "label_en": "ideology",
+          "label_zh": "ideology",
+          "count": 1
+        },
+        {
+          "label_en": "information environment",
+          "label_zh": "information environment",
+          "count": 1
+        },
+        {
+          "label_en": "epistemological beliefs",
+          "label_zh": "epistemological beliefs",
+          "count": 1
+        },
+        {
+          "label_en": "American public opinion",
+          "label_zh": "American public opinion",
+          "count": 1
+        },
         {
           "label_en": "Living",
           "label_zh": "Living",
@@ -128,38 +153,13 @@
           "label_en": "Voters",
           "label_zh": "Voters",
           "count": 1
-        },
-        {
-          "label_en": "Expect",
-          "label_zh": "Expect",
-          "count": 1
-        },
-        {
-          "label_en": "Cooling",
-          "label_zh": "Cooling",
-          "count": 1
-        },
-        {
-          "label_en": "Visibility",
-          "label_zh": "Visibility",
-          "count": 1
-        },
-        {
-          "label_en": "Risk",
-          "label_zh": "Risk",
-          "count": 1
-        },
-        {
-          "label_en": "Management",
-          "label_zh": "Management",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 4
+          "count": 5
         },
         {
           "label_en": "survey",
@@ -188,8 +188,8 @@
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
       "paperCount": 143,
-      "overview_en": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
-      "overview_zh": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, computational analysis to explain what these changes mean for communication.",
+      "overview_en": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -208,7 +208,7 @@
         {
           "label_en": "And",
           "label_zh": "And",
-          "count": 27
+          "count": 26
         },
         {
           "label_en": "The",
@@ -260,16 +260,16 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 74
-        },
-        {
-          "label_en": "computational analysis",
-          "label_zh": "computational analysis",
-          "count": 19
+          "count": 75
         },
         {
           "label_en": "survey",
           "label_zh": "survey",
+          "count": 18
+        },
+        {
+          "label_en": "computational analysis",
+          "label_zh": "computational analysis",
           "count": 18
         },
         {
@@ -314,7 +314,7 @@
     {
       "journalName": "JOURNAL OF COMMUNICATION",
       "journalSlug": "journal-of-communication",
-      "paperCount": 5,
+      "paperCount": 4,
       "topic_bias_en": [
         "And",
         "The",
@@ -328,18 +328,16 @@
         "Nssc"
       ],
       "method_bias_en": [
-        "mixed methods",
-        "computational analysis"
+        "mixed methods"
       ],
       "method_bias_zh": [
-        "mixed methods",
-        "computational analysis"
+        "mixed methods"
       ]
     },
     {
       "journalName": "POLITICAL COMMUNICATION",
       "journalSlug": "political-communication",
-      "paperCount": 45,
+      "paperCount": 46,
       "topic_bias_en": [
         "Politics",
         "social media",
@@ -505,7 +503,7 @@
     {
       "label_en": "And",
       "label_zh": "And",
-      "count": 27
+      "count": 26
     },
     {
       "label_en": "The",
@@ -567,16 +565,16 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 74
-    },
-    {
-      "label_en": "computational analysis",
-      "label_zh": "computational analysis",
-      "count": 19
+      "count": 75
     },
     {
       "label_en": "survey",
       "label_zh": "survey",
+      "count": 18
+    },
+    {
+      "label_en": "computational analysis",
+      "label_zh": "computational analysis",
       "count": 18
     },
     {
