@@ -1,28 +1,58 @@
 {
-  "generatedAt": "2026-12-31T02:04:07.497Z",
+  "generatedAt": "2027-01-01T02:20:17.566Z",
   "snapshots": [
     {
       "key": "7d",
       "label_en": "Last 7 days",
       "label_zh": "Last 7 days",
       "paperCount": 2,
-      "overview_en": "Across 2 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
-      "overview_zh": "Across 2 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_en": "Across 2 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
+      "overview_zh": "Across 2 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "misinformation",
-        "ideology",
-        "information environment",
-        "epistemological beliefs",
-        "American public opinion"
+        "Leeching",
+        "Legitimacy",
+        "The",
+        "Parasitic",
+        "Use"
       ],
       "hot_topics_zh": [
-        "misinformation",
-        "ideology",
-        "information environment",
-        "epistemological beliefs",
-        "American public opinion"
+        "Leeching",
+        "Legitimacy",
+        "The",
+        "Parasitic",
+        "Use"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "Leeching",
+          "label_zh": "Leeching",
+          "count": 1
+        },
+        {
+          "label_en": "Legitimacy",
+          "label_zh": "Legitimacy",
+          "count": 1
+        },
+        {
+          "label_en": "The",
+          "label_zh": "The",
+          "count": 1
+        },
+        {
+          "label_en": "Parasitic",
+          "label_zh": "Parasitic",
+          "count": 1
+        },
+        {
+          "label_en": "Use",
+          "label_zh": "Use",
+          "count": 1
+        },
+        {
+          "label_en": "Youtube",
+          "label_zh": "Youtube",
+          "count": 1
+        },
         {
           "label_en": "misinformation",
           "label_zh": "misinformation",
@@ -41,36 +71,6 @@
         {
           "label_en": "epistemological beliefs",
           "label_zh": "epistemological beliefs",
-          "count": 1
-        },
-        {
-          "label_en": "American public opinion",
-          "label_zh": "American public opinion",
-          "count": 1
-        },
-        {
-          "label_en": "Living",
-          "label_zh": "Living",
-          "count": 1
-        },
-        {
-          "label_en": "Your",
-          "label_zh": "Your",
-          "count": 1
-        },
-        {
-          "label_en": "Reputation",
-          "label_zh": "Reputation",
-          "count": 1
-        },
-        {
-          "label_en": "What",
-          "label_zh": "What",
-          "count": 1
-        },
-        {
-          "label_en": "Voters",
-          "label_zh": "Voters",
           "count": 1
         }
       ],
@@ -86,24 +86,54 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 12,
-      "overview_en": "Across 12 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 12 papers, the most visible themes are misinformation, ideology, information environment. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 13,
+      "overview_en": "Across 13 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 13 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
-        "misinformation",
-        "ideology",
-        "information environment",
-        "epistemological beliefs",
-        "American public opinion"
+        "Leeching",
+        "Legitimacy",
+        "The",
+        "Parasitic",
+        "Use"
       ],
       "hot_topics_zh": [
-        "misinformation",
-        "ideology",
-        "information environment",
-        "epistemological beliefs",
-        "American public opinion"
+        "Leeching",
+        "Legitimacy",
+        "The",
+        "Parasitic",
+        "Use"
       ],
       "high_frequency_keywords": [
+        {
+          "label_en": "Leeching",
+          "label_zh": "Leeching",
+          "count": 1
+        },
+        {
+          "label_en": "Legitimacy",
+          "label_zh": "Legitimacy",
+          "count": 1
+        },
+        {
+          "label_en": "The",
+          "label_zh": "The",
+          "count": 1
+        },
+        {
+          "label_en": "Parasitic",
+          "label_zh": "Parasitic",
+          "count": 1
+        },
+        {
+          "label_en": "Use",
+          "label_zh": "Use",
+          "count": 1
+        },
+        {
+          "label_en": "Youtube",
+          "label_zh": "Youtube",
+          "count": 1
+        },
         {
           "label_en": "misinformation",
           "label_zh": "misinformation",
@@ -123,43 +153,13 @@
           "label_en": "epistemological beliefs",
           "label_zh": "epistemological beliefs",
           "count": 1
-        },
-        {
-          "label_en": "American public opinion",
-          "label_zh": "American public opinion",
-          "count": 1
-        },
-        {
-          "label_en": "Living",
-          "label_zh": "Living",
-          "count": 1
-        },
-        {
-          "label_en": "Your",
-          "label_zh": "Your",
-          "count": 1
-        },
-        {
-          "label_en": "Reputation",
-          "label_zh": "Reputation",
-          "count": 1
-        },
-        {
-          "label_en": "What",
-          "label_zh": "What",
-          "count": 1
-        },
-        {
-          "label_en": "Voters",
-          "label_zh": "Voters",
-          "count": 1
         }
       ],
       "high_frequency_methods": [
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 5
+          "count": 6
         },
         {
           "label_en": "survey",
@@ -187,9 +187,9 @@
       "key": "180d",
       "label_en": "Last 6 months",
       "label_zh": "Last 6 months",
-      "paperCount": 143,
-      "overview_en": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 143 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 144,
+      "overview_en": "Across 144 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 144 papers, the most visible themes are And, The, Politics. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
         "And",
         "The",
@@ -213,7 +213,7 @@
         {
           "label_en": "The",
           "label_zh": "The",
-          "count": 24
+          "count": 25
         },
         {
           "label_en": "Politics",
@@ -260,7 +260,7 @@
         {
           "label_en": "mixed methods",
           "label_zh": "mixed methods",
-          "count": 75
+          "count": 76
         },
         {
           "label_en": "survey",
@@ -366,7 +366,7 @@
     {
       "journalName": "Digital Journalism",
       "journalSlug": "digital-journalism",
-      "paperCount": 59,
+      "paperCount": 60,
       "topic_bias_en": [
         "Journalism",
         "Work (physics)",
@@ -508,7 +508,7 @@
     {
       "label_en": "The",
       "label_zh": "The",
-      "count": 24
+      "count": 25
     },
     {
       "label_en": "Politics",
@@ -565,7 +565,7 @@
     {
       "label_en": "mixed methods",
       "label_zh": "mixed methods",
-      "count": 75
+      "count": 76
     },
     {
       "label_en": "survey",
