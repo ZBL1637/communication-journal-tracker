@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:20:17.566Z",
+  "generatedAt": "2027-01-02T02:20:52.338Z",
   "snapshots": [
     {
       "key": "7d",
@@ -86,9 +86,9 @@
       "key": "30d",
       "label_en": "Last 30 days",
       "label_zh": "Last 30 days",
-      "paperCount": 13,
-      "overview_en": "Across 13 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
-      "overview_zh": "Across 13 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "paperCount": 12,
+      "overview_en": "Across 12 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
+      "overview_zh": "Across 12 papers, the most visible themes are Leeching, Legitimacy, The. Researchers most often rely on mixed methods, survey to explain what these changes mean for communication.",
       "hot_topics_en": [
         "Leeching",
         "Legitimacy",
@@ -169,12 +169,12 @@
         {
           "label_en": "experiment",
           "label_zh": "experiment",
-          "count": 3
+          "count": 2
         },
         {
           "label_en": "computational analysis",
           "label_zh": "computational analysis",
-          "count": 3
+          "count": 2
         },
         {
           "label_en": "interview",
